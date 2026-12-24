@@ -1,0 +1,1769 @@
+{
+  "bron": [
+    "Raad van Beheer, alle FCI-rassen: https://www.houdenvanhonden.nl/hondenrassen/alle-rassen/",
+    "Supplementaire namen: https://github.com/dariusk/corpora/blob/master/data/animals/dogs.json"
+  ],
+  "opmerking": "De Nederlandstalige FCI-lijst is aangevuld tot 440 opties; aanvullingen zijn een praktische selectie, geen volledige stamboomregistratie.",
+  "rassen": [
+    {
+      "naam": "Affenpinscher",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Afghaanse windhond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Afghan Hound",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Aïdi",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Airedale Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Akita",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Alaska Malamute",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Alpenländische Dachsbracke",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "American Akita",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "American Foxhound",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "American Staffordshire Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Amerikaanse Cocker Spaniel",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Amerikaanse Water Spaniel",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Anglo-Français de Petite Vénerie",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Appenzeller Sennenhond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Argentijnse Dog",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Ariégois",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Armenian Gampr dog",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Australian Cattle Dog",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Australian Kelpie",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Australian Shepherd",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Australian Silky Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Australian Stumpy Tail Cattle Dog",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Australian Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Azawakh",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Barbet",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Barsoi",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Basenji",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Basset Artésien Normand",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Basset Bleu de Gascogne",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Basset Fauve de Bretagne",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Basset Hound",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Bayerischer Gebirgsschweisshund",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Beagle",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Beagle Harrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Bearded Collie",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Beauceron",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Bedlington Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Belgische Herdershond, Groenendaeler",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Belgische Herdershond, Laekense",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Belgische Herdershond, Mechelse",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Belgische Herdershond, Tervuerense",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Bergamasco",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Berghond van de Maremmen",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Berner Laufhund",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Berner Niederlaufhund",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Berner Sennenhond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Bichon frisé",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Billy",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Black and Tan Coonhound",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Bloedhond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Blue Paul Terrier",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Bolognezer",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Bordeaux Dog",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Border Collie",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Border Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Bosanski Ostrodlaki Gonic Barak",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Boston Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Bouvier des Ardennes",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Bouvier des Flandres",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Boxer",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Bracco Italiano",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Brandlbracke",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Braque d'Auvergne",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Braque de l'Ariège",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Braque du Bourbonnais",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Braque Français, type Gascogne",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Braque Français, type Pyrénées (klein)",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Braque Saint Germain",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Braziliaanse Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Briard",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Briquet Griffon Vendéen",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Broholmer",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Bull Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Bullmastiff",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Burgos Pointer",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Cairn Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Canaänhond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Cane Corso",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Cão da Serra da Estrela, korthaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Cão da Serra da Estrela, langhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Cão da Serra de Aires",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Cão de Agua Português",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Cão de Castro Laboreiro",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Cão de Gado Transmontano",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Cão Fila de São Miguel",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Cavalier King Charles Spaniël",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Cavapoo",
+      "categorie": "Kruising"
+    },
+    {
+      "naam": "Centraal-Aziatische Ovcharka",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Cesky Fousek",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Cesky Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Chart Polski",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Chesapeake Bay Retriever",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Chien d'Artois",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Chihuahua, korthaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Chihuahua, langhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Chinese Crested Dog",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Chinese Naakthond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Chodsky Pes",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Chow Chow",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Cimarrón Uruguayo",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Ciobanesc Romanesc Carpatin",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Ciobanesc Romanesc de Bucovina",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Ciobanesc Romanesc Mioritic",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Cirneco dell'Etna",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Clumber Spaniel",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Cockapoo",
+      "categorie": "Kruising"
+    },
+    {
+      "naam": "Continental Bulldog",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Coton de Tuléar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Crnogorski Planinski Gonic",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Curly Coated Retriever",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dalmatische Hond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dandie Dinmont Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dashond, korthaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dashond, langhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dashond, ruwhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Deens-Zweedse Boerderijhond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Deerhound",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dobermann",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dogue de Bordeaux",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Drentsche Patrijshond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Drever",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Duitse Brak",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Duitse Dog, blauw",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Duitse Dog, geel/gestroomd",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Duitse Dog, zwart/zwart-wit",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Duitse Dwergpinscher",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Duitse Herdershond Langstokhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Duitse Herdershond Stokhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Duitse Jachtterrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Duitse Pinscher",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Duitse Staande Hond Draadhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Duitse Staande Hond Korthaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Duitse Staande Hond Langhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Duitse Staande Hond Stekelhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Duitse Wachtelhond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dunker",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dwergdashond, korthaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dwergdashond, langhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dwergdashond, ruwhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dwergkeeshond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dwergpoedel",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dwergpoedel, grijs-abrikoos-rood",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dwergschnauzer, peper en zout",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dwergschnauzer, wit",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dwergschnauzer, zwart",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Dwergschnauzer, zwart-zilver",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Eesti Hagijas",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Engelse Bulldog",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Engelse Cocker Spaniel",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Engelse Setter",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Engelse Springer Spaniel",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Engelse Toy Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "English Foxhound",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Entlebucher Sennenhond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Epagneul Bleu de Picardie",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Epagneul Breton",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Epagneul de Pont-Audemer",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Epagneul Français",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Epagneul Nain Continental, Papillon",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Epagneul Nain Continental, Phalène",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Epagneul Picard",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Erdélyi Kopo",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Estrela Mountain Dog",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Eurasier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Field Spaniel",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Fila Brasileiro",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Finse Brak",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Finse Lappenhond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Finse Spits",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Flatcoated Retriever",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Foxterrier Draadhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Foxterrier Gladhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Français Blanc et Noir",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Français Blanc et Orange",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Français Tricolore",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Franse Bulldog",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Galgo Español",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Gammel Dansk Hønsehund",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Giant Schnauzer",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Golden Retriever",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Goldendoodle",
+      "categorie": "Kruising"
+    },
+    {
+      "naam": "Gonczy Polski",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Gordon Setter",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Gos d'Atura Català",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Grand Anglo-Français Blanc et Noir",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Grand Anglo-Français Blanc et Orange",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Grand Anglo-Français Tricolore",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Grand Basset Griffon Vendéen",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Grand Bleu de Gascogne",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Grand Gascon Saintongeois",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Grand Griffon vendéen",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Greyhound",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Griffon belge",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Griffon Bleu de Gascogne",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Griffon bruxellois",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Griffon Fauve de Bretagne",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Griffon Korthals",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Griffon Nivernais",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Groenlandhond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Grote Keeshond, bruin-zwart",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Grote Keeshond, wit",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Grote Keeshond, wolfsgrijs",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Grote Münsterlander",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Grote Poedel",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Grote Poedel, grijs-abrikoos-rood",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Grote Zwitserse Sennenhond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Haldenstøvare",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Hamiltonstövare",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Hannover'scher Schweisshund",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Harrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Havanezer",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Heidewachtel",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Hellinikos Ichnilatis",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Hokkaido",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Hollandse Herdershond, korthaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Hollandse Herdershond, langhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Hollandse Herdershond, ruwhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Hollandse Smoushond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Hovawart",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Hrvatski Ovcar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Hygenhund",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Ierse rood-witte Setter",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Ierse Setter",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Ierse Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Ierse Water Spaniel",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Ierse Wolfshond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "IJslandse Hond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Indian Spitz",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Irish Glen of Imaal Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Irish Soft Coated Wheaten Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Istarski Kratkodlaki Gonic",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Istarski Ostrodlaki Gonic",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Italiaans Windhondje",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Jack Russell Terriër",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Jämthund",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Japanse Spaniel",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Japanse Spits",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Japanse Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Jura Laufhund",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Jura Niederlaufhund",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Kai",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Kangal Köpek",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Kaninchen Dashond, korthaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Kaninchen Dashond, langhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Kaninchen Dashond, ruwhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Karelische Berenhond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Kaukasische Ovcharka",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Kerry Blue Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "King Charles Spaniël",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "King Shepherd",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Kintamani Bali Dog",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Kishu",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Kleine Keeshond, bruin-zwart",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Kleine Keeshond, oranje en anderskleurig",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Kleine Keeshond, wit",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Komondor",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Korea Jindo Dog",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Kraski Ovcar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Kromfohrländer",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Kuvasz",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Labradoodle",
+      "categorie": "Kruising"
+    },
+    {
+      "naam": "Labrador Retriever",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Lagotto Romagnolo",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Lakeland Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Lancashire Heeler",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Landseer ECT",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Lapinporokoira",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Leeuwhondje",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Leonberger",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Lhasa Apso",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Luzerner Laufhund",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Luzerner Niederlaufhund",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Magyar Agár",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Maltezer",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Manchester Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Maremma Sheepdog",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Markiesje",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Mastiff",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Mastin del Pirineo",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Mastin Español",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Mastino Napoletano",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Mexicaanse Naakthond, medio",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Mexicaanse Naakthond, miniatuur",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Mexicaanse Naakthond, standaard",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Middenslag Keeshond, bruin-zwart",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Middenslag Keeshond, oranje en anderkleurig",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Middenslag Keeshond, wit",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Middenslag Poedel",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Middenslag Poedel, grijs-abrikoos-rood",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Middenslag Schnauzer, peper en zout",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Middenslag Schnauzer, zwart",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Miniature American Shepherd",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Miniatuur Bull Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Mopshond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Mudi",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Nederlandse Kooikerhondje",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Nederlandse Schapendoes",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Newfoundland",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Newfoundlander",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Noorse Buhund",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Noorse Elandhond Grijs",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Noorse Elandhond Zwart",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Noorse Lundehund",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Norfolk Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Norrbottenspets",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Norwich Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Nova Scotia Duck Tolling Retriever",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Ogar Polski",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Old English Sheepdog",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Oostenrijkse Pinscher",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Oostsiberische Laika",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Otterhound",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Parson Russell Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Pekingees",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Pekingese",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Perdigueiro de Burgos",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Perdigueiro Português",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Perro de Agua Español",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Perro de Pastor Mallorquin",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Perro Dogo Mallorquín",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Peruaanse Naakthond, groot",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Peruaanse Naakthond, middenslag",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Peruaanse Naakthond, miniatuur",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Petit Basset griffon vendéen",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Petit Bleu de Gascogne",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Petit Brabançon",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Petit Gascon Saintongeois",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Pharaohond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Picardische Herdershond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Podenco Canario",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Podenco Ibicenco, gladhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Podenco Ibicenco, ruwhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Podengo Português, groot, gladhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Podengo Português, groot, ruwhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Podengo Português, klein, gladhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Podengo Português, klein, ruwhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Podengo Português, middenslag, gladhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Podengo Português, middenslag, ruwhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Poedelpointer",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Pointer",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Poitevin",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Polski Owczarek Nizinny",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Pomsky",
+      "categorie": "Kruising"
+    },
+    {
+      "naam": "Pont-Audemer Spaniel",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Porcelaine",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Posavski Gonic",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Prazsky Krysarik",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Presa Canario",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Puli, anders dan wit",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Puli, wit",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Pumi",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Pyreneese Berghond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Pyreneese Herdershond à face rase",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Pyreneese Herdershond à poil long",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Rafeiro do Alentejo",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Rastreador Brasileiro",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Rhodesian Ridgeback",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Riesenschnauzer, peper en zout",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Riesenschnauzer, zwart",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Riesenschnauzer, zwart zilver",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Rottweiler",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Russell Terrier",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Russian Toy, korthaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Russian Toy, langhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Russisch-Europese Laika",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Saarlooswolfhond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Sabueso Español",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Saluki",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Samojeed",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Sarplaninac",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Schillerstövare",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Schipperke",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Schotse Herdershond Korthaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Schotse Herdershond Langhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Schotse Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Schwyzer Laufhund",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Schwyzer Niederlaufhund",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Sealyham Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Segugio Italiano Gladhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Segugio Italiano Ruwhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Segugio Maremmano",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Serbian Tricolour Hound",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Shar-Pei",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Shetland Sheepdog",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Shiba",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Shih Tzu",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Shikoku",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Siberian Husky",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Sint Bernard, korthaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Sint Bernard, langhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Skye Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Sloughi",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Slovenský čuvač",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Slovenský Hrubosrstý Stavac",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Slovenský Kopov",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Smålandsstövare",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Spinone Italiano",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Srpski Gonic",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Srpski Trobojni Gonic",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Stabijhoun",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Stabyhoun",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Staffordshire Bull Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Steirische ruwharige Brak",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Sussex Spaniel",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Taiwan Dog",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Tatrahond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Thai Bangkaew Dog",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Thai Ridgeback Dog",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Tibetaanse Mastiff",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Tibetaanse Spaniel",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Tibetaanse Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Tiroler Brak",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Tornjak",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Tosa",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Toy Fox Terrier",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Toypoedel",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Tsjechoslowaakse Wolfhond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Västgötaspets",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Vizsla Draadhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Vizsla Korthaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Volpino Italiano",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Weimaraner, korthaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Weimaraner, langhaar",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Welsh Corgi Cardigan",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Welsh Corgi Pembroke",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Welsh Springer Spaniel",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Welsh Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "West Highland White Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Westfaalse Dasbrak",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Westsiberische Laika",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Wetterhoun",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Whippet",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Wirehaired Vizsla",
+      "categorie": "Aanvullend"
+    },
+    {
+      "naam": "Yakutskaya Laika",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Yorkshire Terrier",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Zuid-Russische Ovcharka",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Zwart Russische Terriër",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Zweedse Lappenhond",
+      "categorie": "FCI"
+    },
+    {
+      "naam": "Zwitserse Witte Herdershond",
+      "categorie": "FCI"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Trucschool — samen leren, samen plezier",
+  "short_name": "Trucschool",
+  "lang": "nl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf6ed",
+  "theme_color": "#7b352a",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

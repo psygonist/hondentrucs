@@ -1,0 +1,444 @@
+{
+ "trainingsuitleg": [
+  "Markeren: kies een klikker of het woord “Ja”. Markeer precies op het goede moment en geef dan binnen een paar seconden de beloning.",
+  "Sessie: 3 tot 5 minuten, ongeveer 5 tot 10 herhalingen, een paar keer per dag. Eindig met iets dat lukt.",
+  "Volgende stap: pas bij 8 van de 10 goede pogingen. Twee keer achter elkaar mis? Ga een stap terug.",
+  "Signaalwoord: voeg het toe als het gedrag voorspelbaar lukt. Zeg het één keer.",
+  "Generaliseren: oefen daarna op andere plekken, met steeds iets meer afleiding.",
+  "Welzijn: niet duwen of straffen. Stop bij hijgen door stress, wegkijken, lippen likken, gapen of weglopen. Bij pijn of kreupelheid: naar de dierenarts. Haal de beloningen van zijn dagrantsoen af."
+ ],
+ "trucs": [
+  {
+   "naam": "Naam en aandacht",
+   "niveau": 1,
+   "eerstAanleren": "",
+   "doel": "Je hond kijkt je aan zodra hij zijn naam hoort.",
+   "benodigd": "Kleine zachte beloningen",
+   "signaal": "De naam; geen handsignaal",
+   "stappen": [
+    "Zeg in een rustige kamer één keer de naam en markeer zodra hij kijkt.",
+    "Wacht tot hij wegkijkt en zeg de naam opnieuw.",
+    "Wacht na het kijken 1 tot 3 seconden voor je markeert.",
+    "Oefen in de tuin en daarna buiten aan de lijn."
+   ],
+   "veelgemaakteFout": "De naam blijven herhalen, of hem gebruiken om te mopperen.",
+   "alsHetVastloopt": "Maak een zacht geluidje, beloon het kijken en ga naar een rustigere plek.",
+   "waarschuwing": ""
+  },
+  {
+   "naam": "Zit",
+   "niveau": 1,
+   "eerstAanleren": "",
+   "doel": "Zitten op één signaal, zonder voer in je hand.",
+   "benodigd": "Beloningen, stroeve ondergrond",
+   "signaal": "“Zit” + open hand omhoog",
+   "stappen": [
+    "Beweeg een snoepje van de neus schuin naar achteren; markeer als het achterwerk de grond raakt.",
+    "Maak dezelfde beweging met een lege hand en beloon uit je andere hand.",
+    "Zeg “Zit”, wacht een tel en geef dan het handsignaal.",
+    "Oefen staand, zittend en met je gezicht een andere kant op.",
+    "Bouw de duur op: beloon na 2, dan 5, dan 10 seconden zitten. Geef daarna vrij met “Oké”."
+   ],
+   "veelgemaakteFout": "Het achterwerk omlaag duwen.",
+   "alsHetVastloopt": "Houd de hand lager en oefen met zijn achterkant tegen een muur, zodat hij niet achteruit loopt.",
+   "waarschuwing": ""
+  },
+  {
+   "naam": "Af",
+   "niveau": 1,
+   "eerstAanleren": "Zit",
+   "doel": "Liggen met ellebogen en buik op de grond.",
+   "benodigd": "Beloningen, zachte ondergrond",
+   "signaal": "“Af” + vlakke hand omlaag",
+   "stappen": [
+    "Breng vanuit zit een snoepje recht naar de grond tussen de voorpoten.",
+    "Schuif het langzaam naar voren en markeer als de ellebogen raken.",
+    "Gebruik een lege hand en beloon na het liggen.",
+    "Voeg het woord toe vóór het handsignaal."
+   ],
+   "veelgemaakteFout": "Op de schouders drukken.",
+   "alsHetVastloopt": "Lok hem onder je gebogen been of een lage stoel door.",
+   "waarschuwing": ""
+  },
+  {
+   "naam": "Blijf",
+   "niveau": 1,
+   "eerstAanleren": "Zit",
+   "doel": "Blijven zitten tot jij hem vrijgeeft.",
+   "benodigd": "Beloningen",
+   "signaal": "“Blijf” + handpalm naar voren; vrijgave “Oké”",
+   "stappen": [
+    "Vraag zit, wacht 1 seconde, beloon in zit en geef vrij.",
+    "Bouw op naar 10 seconden en wissel korte en lange pogingen af.",
+    "Doe één stap weg, kom direct terug en beloon.",
+    "Vergroot afstand en afleiding, steeds maar één tegelijk."
+   ],
+   "veelgemaakteFout": "Na het blijven naar je toe roepen; in het begin keer je altijd terug.",
+   "alsHetVastloopt": "Staat hij op, begin dan zonder mopperen opnieuw en maak het makkelijker.",
+   "waarschuwing": ""
+  },
+  {
+   "naam": "Hier",
+   "niveau": 1,
+   "eerstAanleren": "Naam en aandacht",
+   "doel": "Vlot naar je toe komen en zich bij de halsband laten pakken.",
+   "benodigd": "Extra lekkere beloning, lange lijn",
+   "signaal": "“Hier” + armen wijd",
+   "stappen": [
+    "Doe een paar passen achteruit en roep vrolijk zodra hij meekomt.",
+    "Pak zacht de halsband, beloon en laat hem weer gaan.",
+    "Laat iemand hem even vasthouden terwijl jij wegloopt en roept.",
+    "Oefen buiten aan een lange lijn aan een borstuig."
+   ],
+   "veelgemaakteFout": "Roepen voor iets vervelends of blijven roepen als hij niet komt.",
+   "alsHetVastloopt": "Verklein de afstand, ren van hem weg en maak de beloning beter.",
+   "waarschuwing": "Laat hem pas los op een veilige, toegestane plek als dit heel betrouwbaar is."
+  },
+  {
+   "naam": "Neus tegen hand",
+   "niveau": 1,
+   "eerstAanleren": "",
+   "doel": "Zijn neus tegen je vlakke hand duwen.",
+   "benodigd": "Beloningen",
+   "signaal": "“Tik” + vlakke hand",
+   "stappen": [
+    "Houd je hand vlak naast de neus en markeer de aanraking.",
+    "Beloon uit je andere hand, weg van de doelhand.",
+    "Zet de hand hoger, lager en op een paar passen afstand.",
+    "Zeg “Tik” net voor je de hand aanbiedt."
+   ],
+   "veelgemaakteFout": "De hand tegen de neus drukken.",
+   "alsHetVastloopt": "Wrijf even een snoepje langs de handpalm en haal het dan weg.",
+   "waarschuwing": ""
+  },
+  {
+   "naam": "Poot geven",
+   "niveau": 1,
+   "eerstAanleren": "Zit",
+   "doel": "Een voorpoot in je hand leggen.",
+   "benodigd": "Beloningen",
+   "signaal": "“Poot” + open hand laag",
+   "stappen": [
+    "Verstop een snoepje in je vuist en houd die laag voor hem.",
+    "Markeer elke poothandeling tegen de vuist.",
+    "Bied een lege open hand aan en beloon uit de andere.",
+    "Voeg “Poot” toe vóór je de hand uitsteekt."
+   ],
+   "veelgemaakteFout": "Zelf de poot pakken.",
+   "alsHetVastloopt": "Houd de vuist iets opzij, zodat hij zijn gewicht verplaatst.",
+   "waarschuwing": ""
+  },
+  {
+   "naam": "High five",
+   "niveau": 2,
+   "eerstAanleren": "Poot geven",
+   "doel": "Met zijn poot tegen je rechtopstaande hand tikken.",
+   "benodigd": "Beloningen",
+   "signaal": "“Vijf” + handpalm rechtop",
+   "stappen": [
+    "Vraag een poot met je hand schuin.",
+    "Draai je hand steeds iets verder rechtop.",
+    "Markeer een korte tik; vasthouden hoeft niet.",
+    "Vervang “Poot” door “Vijf”."
+   ],
+   "veelgemaakteFout": "De hand te hoog houden.",
+   "alsHetVastloopt": "Ga terug naar de laatste handstand die lukte.",
+   "waarschuwing": ""
+  },
+  {
+   "naam": "Draai",
+   "niveau": 1,
+   "eerstAanleren": "",
+   "doel": "Een volledig rondje om zijn as draaien.",
+   "benodigd": "Beloningen",
+   "signaal": "“Draai” + cirkel met je vinger",
+   "stappen": [
+    "Lok met een snoepje een halve cirkel en markeer.",
+    "Maak de cirkel rond.",
+    "Gebruik een lege hand.",
+    "Verklein het gebaar; leer de andere richting apart met een ander woord."
+   ],
+   "veelgemaakteFout": "Te snel bewegen of een te krappe bocht vragen.",
+   "alsHetVastloopt": "Beloon elk kwart rondje.",
+   "waarschuwing": "Oefen niet op een gladde vloer."
+  },
+  {
+   "naam": "Tussen je benen",
+   "niveau": 1,
+   "eerstAanleren": "",
+   "doel": "Van achter komen en tussen je benen blijven staan.",
+   "benodigd": "Beloningen",
+   "signaal": "“Midden” + hand tussen je knieën",
+   "stappen": [
+    "Sta wijd met de hond achter je en beloon dat hij zijn kop ertussen steekt.",
+    "Lok stap voor stap verder tot de schouders erdoor zijn.",
+    "Voer hoog en recht voor zijn borst, zodat hij blijft staan.",
+    "Voeg “Midden” toe."
+   ],
+   "veelgemaakteFout": "Je knieën tegen de hond klemmen.",
+   "alsHetVastloopt": "Ga wijder staan en beloon alleen het naderen. Dwing een voorzichtige hond niet.",
+   "waarschuwing": ""
+  },
+  {
+   "naam": "Slalom door je benen",
+   "niveau": 2,
+   "eerstAanleren": "Tussen je benen",
+   "doel": "In een acht door je benen lopen terwijl jij stapt.",
+   "benodigd": "Beloningen in beide handen",
+   "signaal": "“Slalom” + hand langs het been",
+   "stappen": [
+    "Zet een grote stap en lok hem van binnen naar buiten door de opening.",
+    "Stap met het andere been en lok de andere kant op.",
+    "Beloon na twee, later na vier passages.",
+    "Maak het handgebaar kleiner en loop vloeiender."
+   ],
+   "veelgemaakteFout": "Te kleine passen maken en op hem gaan staan.",
+   "alsHetVastloopt": "Sta stil en beloon elke passage.",
+   "waarschuwing": ""
+  },
+  {
+   "naam": "Poten op een verhoging",
+   "niveau": 2,
+   "eerstAanleren": "Neus tegen hand",
+   "doel": "Twee voorpoten op een kist zetten en blijven staan.",
+   "benodigd": "Lage, stevige, stroeve kist",
+   "signaal": "“Op” + wijzen naar de kist",
+   "stappen": [
+    "Beloon kijken naar en snuffelen aan de kist.",
+    "Lok of wacht tot één poot erop staat.",
+    "Beloon twee poten en voer terwijl hij staat.",
+    "Bouw de duur op en geef “Oké” om af te stappen."
+   ],
+   "veelgemaakteFout": "Een wankel of te hoog voorwerp gebruiken.",
+   "alsHetVastloopt": "Gebruik een plat, dik boek of een traptrede van een paar centimeter.",
+   "waarschuwing": "Niets mag kantelen of wegglijden."
+  },
+  {
+   "naam": "Ga naar je mat",
+   "niveau": 2,
+   "eerstAanleren": "Af",
+   "doel": "Naar zijn mat lopen en daar rustig blijven liggen tot jij hem vrijgeeft.",
+   "benodigd": "Mat of kleedje, beloningen",
+   "signaal": "“Mat” + wijzen; vrijgave “Oké”",
+   "stappen": [
+    "Beloon elke blik of stap richting de mat.",
+    "Markeer vier poten op de mat en gooi de beloning ernaast om opnieuw te beginnen.",
+    "Vraag “Af” op de mat en beloon daar.",
+    "Beloon rustig blijven liggen: na 1, dan 2, dan 5 seconden en langer. Zeg “Oké” en laat hem opstaan.",
+    "Vergroot de afstand en voeg afleiding toe."
+   ],
+   "veelgemaakteFout": "De mat als strafplek gebruiken.",
+   "alsHetVastloopt": "Leg de mat vlakbij en beloon al één poot erop.",
+   "waarschuwing": ""
+  },
+  {
+   "naam": "Doelschijfje aanraken",
+   "niveau": 2,
+   "eerstAanleren": "Neus tegen hand",
+   "doel": "Een doel met zijn neus indrukken.",
+   "benodigd": "Deksel of stevig kaartje",
+   "signaal": "“Duw” + wijzen",
+   "stappen": [
+    "Houd het doel in je hand en markeer elke neustik.",
+    "Leg het op de grond en later hoger.",
+    "Plak het op een stevige muur en wacht op een duidelijke duw.",
+    "Voeg “Duw” toe."
+   ],
+   "veelgemaakteFout": "Ook likken of bijten belonen.",
+   "alsHetVastloopt": "Houd het weer vlak bij je handsignaal en markeer sneller.",
+   "waarschuwing": "Houd los plakband en kleine onderdelen uit zijn bek."
+  },
+  {
+   "naam": "Deur dicht doen",
+   "niveau": 3,
+   "eerstAanleren": "Doelschijfje aanraken",
+   "doel": "Een lichte deur met zijn neus dichtduwen.",
+   "benodigd": "Lichte kastdeur, doelkaartje",
+   "signaal": "“Deur” + wijzen",
+   "stappen": [
+    "Plak het doel op de deur en zet je voet ertegen zodat hij niet beweegt.",
+    "Laat de deur een klein stukje meegeven en markeer de duw.",
+    "Vraag een stevigere duw tot de klik.",
+    "Maak het doel kleiner en haal het weg.",
+    "Ga naar een lichte kamerdeur."
+   ],
+   "veelgemaakteFout": "Meteen met een zware of hard klikkende deur beginnen.",
+   "alsHetVastloopt": "Laat hem eerst op afstand aan het geluid wennen en beloon rust.",
+   "waarschuwing": "Houd poten en staart uit de kier; nooit bij tocht of glazen deuren."
+  },
+  {
+   "naam": "Speelgoed vasthouden",
+   "niveau": 2,
+   "eerstAanleren": "",
+   "doel": "Een speeltje in zijn bek houden tot jij markeert.",
+   "benodigd": "Zacht speeltje of dummy",
+   "signaal": "“Vast” + speeltje aanbieden",
+   "stappen": [
+    "Markeer snuffelen aan het speeltje.",
+    "Markeer bek eromheen.",
+    "Wacht een halve seconde, later twee of drie.",
+    "Haal je hand kort weg en pak het speeltje rustig terug."
+   ],
+   "veelgemaakteFout": "De bek dichthouden of het speeltje erin duwen.",
+   "alsHetVastloopt": "Maak het speeltje even levendig en markeer eerder.",
+   "waarschuwing": ""
+  },
+  {
+   "naam": "Los",
+   "niveau": 2,
+   "eerstAanleren": "Speelgoed vasthouden",
+   "doel": "Op signaal loslaten.",
+   "benodigd": "Speeltje en extra lekkere beloning",
+   "signaal": "“Los” + open hand eronder",
+   "stappen": [
+    "Toon een beloning als hij iets vasthoudt en markeer het loslaten.",
+    "Zeg “Los” vóór je de beloning toont.",
+    "Wacht na het woord met de beloning tevoorschijn halen.",
+    "Geef het speeltje vaak terug."
+   ],
+   "veelgemaakteFout": "Trekken of het voorwerp uit zijn bek wringen.",
+   "alsHetVastloopt": "Ruil met een tweede, gelijk speeltje.",
+   "waarschuwing": "Verdedigt hij spullen met grommen of happen, stop en schakel een gedragsdeskundige in."
+  },
+  {
+   "naam": "Apporteren",
+   "niveau": 3,
+   "eerstAanleren": "Los",
+   "doel": "Een voorwerp halen en in je hand geven.",
+   "benodigd": "Dummy of speeltje, rustige ruimte",
+   "signaal": "“Apport” + wijzen",
+   "stappen": [
+    "Laat hem het voorwerp uit je hand nemen en teruggeven.",
+    "Leg het een halve meter verder.",
+    "Gooi kort en moedig terugkomen aan.",
+    "Beloon alleen afgifte in je hand.",
+    "Vergroot geleidelijk de afstand."
+   ],
+   "veelgemaakteFout": "Achter hem aan gaan als hij wegloopt met het voorwerp.",
+   "alsHetVastloopt": "Loop zelf weg en oefen halen en terugbrengen als losse onderdelen.",
+   "waarschuwing": "Gooi geen stokken."
+  },
+  {
+   "naam": "Opruimen in de mand",
+   "niveau": 3,
+   "eerstAanleren": "Apporteren",
+   "doel": "Speeltjes boven de mand loslaten.",
+   "benodigd": "Ruime lage mand, drie speeltjes",
+   "signaal": "“Opruimen” + wijzen naar de mand",
+   "stappen": [
+    "Zit achter de mand en houd je hand erboven voor de afgifte.",
+    "Zeg “Los” boven de mand en trek je hand weg.",
+    "Markeer alleen als het speeltje erin valt.",
+    "Ga verder van de mand zitten.",
+    "Vraag twee, later drie speeltjes voor de beloning."
+   ],
+   "veelgemaakteFout": "Te snel meerdere speeltjes vragen.",
+   "alsHetVastloopt": "Gebruik een bredere mand en beloon weer elk speeltje.",
+   "waarschuwing": ""
+  },
+  {
+   "naam": "Buigen",
+   "niveau": 2,
+   "eerstAanleren": "Neus tegen hand",
+   "doel": "Voorkant laag, achterwerk omhoog.",
+   "benodigd": "Beloningen",
+   "signaal": "“Buig” + zelf licht buigen",
+   "stappen": [
+    "Lok vanuit stand de neus omlaag richting zijn borst.",
+    "Markeer een kleine zakking van de ellebogen.",
+    "Vraag de ellebogen op de grond terwijl de heupen hoog blijven.",
+    "Bouw op tot 2 seconden."
+   ],
+   "veelgemaakteFout": "Zo lang wachten dat hij helemaal gaat liggen.",
+   "alsHetVastloopt": "Markeer eerder. Til hem niet onder zijn buik op.",
+   "waarschuwing": ""
+  },
+  {
+   "naam": "Rol om",
+   "niveau": 3,
+   "eerstAanleren": "Af",
+   "doel": "Vanuit lig een rol over zijn rug maken.",
+   "benodigd": "Kleed of gras",
+   "signaal": "“Rol” + cirkel met je hand",
+   "stappen": [
+    "Lok vanuit af de neus naar zijn schouder tot hij op een heup zakt.",
+    "Markeer plat op de zij.",
+    "Lok de neus verder over de schouder.",
+    "Markeer de rug en daarna de hele rol.",
+    "Gebruik een lege hand."
+   ],
+   "veelgemaakteFout": "Zijn poten vastpakken en omrollen.",
+   "alsHetVastloopt": "Probeer de andere kant of blijf bij “op de zij”.",
+   "waarschuwing": "Niet rond het eten, bij pijn of bij rugklachten. Nooit dwingen."
+  },
+  {
+   "naam": "Achteruit lopen",
+   "niveau": 2,
+   "eerstAanleren": "",
+   "doel": "Recht achteruit lopen.",
+   "benodigd": "Gang tussen muur en bank",
+   "signaal": "“Terug” + hand van je af wuiven",
+   "stappen": [
+    "Sta voor hem en schuif rustig een klein stapje naar voren.",
+    "Markeer één stap van een achterpoot.",
+    "Vraag twee tot vijf stappen.",
+    "Blijf zelf staan en gebruik alleen woord en gebaar."
+   ],
+   "veelgemaakteFout": "Over hem heen buigen of hem omver lopen.",
+   "alsHetVastloopt": "Lok laag onder de kin naar de borst.",
+   "waarschuwing": ""
+  },
+  {
+   "naam": "Kiekeboe (kin op je hand)",
+   "niveau": 2,
+   "eerstAanleren": "Neus tegen hand",
+   "doel": "Zijn kin in je hand laten rusten.",
+   "benodigd": "Beloningen",
+   "signaal": "“Kin” + open hand",
+   "stappen": [
+    "Bied je hand onder de kin aan en markeer elke aanraking.",
+    "Wacht op een beetje gewicht.",
+    "Bouw op van 1 naar 5 seconden.",
+    "Voeg “Kin” toe."
+   ],
+   "veelgemaakteFout": "Zijn kop vasthouden.",
+   "alsHetVastloopt": "Beloon al het zakken van de kop richting je hand.",
+   "waarschuwing": "Trekt hij terug, dan stopt de oefening; dat maakt dit ook nuttig bij verzorging."
+  },
+  {
+   "naam": "Door een hoepel",
+   "niveau": 3,
+   "eerstAanleren": "Neus tegen hand",
+   "doel": "Rustig door een hoepel stappen.",
+   "benodigd": "Lichte hoepel zonder kralen",
+   "signaal": "“Hop” + wijzen door de hoepel",
+   "stappen": [
+    "Houd de hoepel rechtop op de grond en beloon naderen.",
+    "Lok erdoorheen.",
+    "Voeg “Hop” toe.",
+    "Alleen bij een volwassen, gezonde hond: til tot hooguit polshoogte."
+   ],
+   "veelgemaakteFout": "De hoepel optillen terwijl hij erin staat.",
+   "alsHetVastloopt": "Houd hem op de grond en laat iemand helpen.",
+   "waarschuwing": "Niet laten springen bij pups of gewrichtsklachten."
+  },
+  {
+   "naam": "Op je rug zitten",
+   "niveau": 3,
+   "eerstAanleren": "Poten op een verhoging",
+   "doel": "Rustig met de voorpoten op je rug steunen; helemaal zitten is een uitzondering.",
+   "benodigd": "Stroef shirt, mat, helper",
+   "signaal": "“Rug” + op je schouder tikken",
+   "stappen": [
+    "Ga op handen en knieën zitten en beloon rustig naderen.",
+    "Lok één voorpoot op je onderrug of heupen en laat direct afstappen.",
+    "Beloon twee voorpoten, 1 tot 3 seconden.",
+    "Stop hier als eindresultaat.",
+    "Alleen na akkoord van de dierenarts, bij een kleine lichte hond en met een helper: heel kort volledig erop en eraf tillen."
+   ],
+   "veelgemaakteFout": "Hem laten springen, of zelf bewegen terwijl hij erop staat.",
+   "alsHetVastloopt": "Ga terug naar poten op een lage kist.",
+   "waarschuwing": "Niet bij pups, middelgrote of zware honden (dus ook niet volledig bij een volwassen aussie), of bij rug- of heupklachten. Stop als jouw rug protesteert."
+  }
+ ]
+}

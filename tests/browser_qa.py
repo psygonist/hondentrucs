@@ -98,6 +98,16 @@ def main():
             choose_age(page, 0, 4)
             advance(page)
             choose_breed(page, 'Gemengd ras', 'small')
+            expected_tricks = [
+                'Naam en aandacht', 'Zit', 'Af', 'Blijf', 'Hier', 'Neus tegen hand', 'Poot geven',
+                'Draai', 'Tussen je benen', 'High five', 'Slalom door je benen', 'Poten op een verhoging',
+                'Ga naar je mat', 'Doelschijfje aanraken', 'Speelgoed vasthouden', 'Los', 'Buigen',
+                'Achteruit lopen', 'Kiekeboe (kin op je hand)', 'Deur dicht doen', 'Apporteren',
+                'Opruimen in de mand', 'Rol om', 'Door een hoepel', 'Op je rug zitten',
+            ]
+            picker_tricks = page.locator('.trick-choice strong').all_inner_texts()
+            assert picker_tricks == [f'{number:02} · {name}' for number, name in enumerate(expected_tricks, 1)]
+            assert page.locator('.trick-level').all_inner_texts() == ['Niveau 1', 'Niveau 2', 'Niveau 3']
             hoop = page.locator('[data-action="select-trick"][value="door-een-hoepel"]')
             back = page.locator('[data-action="select-trick"][value="op-je-rug-zitten"]')
             assert not hoop.is_disabled() and back.is_disabled()
@@ -109,12 +119,20 @@ def main():
             learning_order = ['Neus tegen hand', 'Doelschijfje aanraken', 'Speelgoed vasthouden', 'Deur dicht doen']
             learning_positions = [plan_text.index(name) for name in learning_order]
             assert learning_positions == sorted(learning_positions), 'Tricks are not shown in chronological learning order'
+            expected_plan_numbers = {
+                'neus-tegen-hand': '06', 'doelschijfje-aanraken': '14', 'speelgoed-vasthouden': '15',
+                'deur-dicht-doen': '20', 'door-een-hoepel': '24',
+            }
+            for trick_id, number in expected_plan_numbers.items():
+                row = page.locator(f'.plan-row[data-trick-id="{trick_id}"]')
+                assert row.locator('.plan-number').inner_text() == number
             page.locator('.bottom-nav [data-view="dashboard"]').click()
             assert 'dichtstbijzijnde illustratietype' in page.locator('.page').inner_text()
             page.locator('.bottom-nav [data-view="plan"]').click()
 
             page.locator('[data-action="open-trick"][data-id="door-een-hoepel"]').click()
             hoop_text = page.locator('.page').inner_text()
+            assert 'TRUC 24 · NIVEAU 3' in hoop_text
             assert 'hoepel-lift is geblokkeerd' in hoop_text
             assert 'hooguit polshoogte' not in page.locator('.detail-list').inner_text()
             page.locator('[data-action="back-to-plan"]').click()

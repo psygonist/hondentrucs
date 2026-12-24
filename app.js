@@ -98,6 +98,7 @@
   const root = document.getElementById('app');
   let trickData;
   let tricks = [];
+  let trickNumbers = new Map();
   let breeds = [];
   let breedListLoaded = false;
   let state = readState();
@@ -326,6 +327,10 @@
     return slug(name);
   }
 
+  function trickNumber(trick) {
+    return String(trickNumbers.get(trickId(trick.naam))).padStart(2, '0');
+  }
+
   function blockedForDog(trick, dog) {
     if (!trick || !dog) return false;
     if (trick.naam === 'Op je rug zitten' && !ageRules(dog).isAdult) return true;
@@ -461,7 +466,7 @@
         const checked = draft.selectedTricks.includes(id);
         const blocked = blockedForDog(trick, draft);
         const precondition = trick.eerstAanleren ? `Eerst: ${trick.eerstAanleren} (wordt automatisch toegevoegd)` : 'Geen voorkennis nodig';
-        return `<label class="trick-choice ${blocked ? 'is-blocked' : ''}"><input type="checkbox" data-action="select-trick" value="${id}" ${checked ? 'checked' : ''} ${blocked ? 'disabled' : ''}><span><strong>${esc(trick.naam)}</strong><small>${esc(personalized(trick.doel, draft))}<br>${esc(precondition)}${blocked ? '<br>Deze truc is voorlopig geblokkeerd voor een pup.' : ''}</small></span><span class="badge">${checked ? 'Gekozen' : `Niv. ${trick.niveau}`}</span></label>`;
+        return `<label class="trick-choice ${blocked ? 'is-blocked' : ''}"><input type="checkbox" data-action="select-trick" value="${id}" ${checked ? 'checked' : ''} ${blocked ? 'disabled' : ''}><span><strong>${trickNumber(trick)} · ${esc(trick.naam)}</strong><small>${esc(personalized(trick.doel, draft))}<br>${esc(precondition)}${blocked ? '<br>Deze truc is voorlopig geblokkeerd voor een pup.' : ''}</small></span><span class="badge">${checked ? 'Gekozen' : `Niv. ${trick.niveau}`}</span></label>`;
       }).join('')}`;
     }).join('');
     return `<span class="eyebrow">Jullie kiezen het tempo</span><h1 id="onboarding-title">Welke trucs lijken jullie leuk?</h1><p>Kies een paar favorieten. Voorkennis komt automatisch in de juiste volgorde in het plan. Je kunt later altijd meer kiezen.</p>
@@ -482,7 +487,7 @@
       ${seniorNotice}
       <div class="section-heading"><div><h2>Jullie voortgang</h2><p>${doneCount} van ${eligible.length} trucs kunnen jullie al</p></div><span class="badge done">${eligible.length ? Math.round(doneCount / eligible.length * 100) : 0}%</span></div>
       <section class="card"><div class="progress-track" role="progressbar" aria-label="Trucvoortgang" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${eligible.length ? Math.round(doneCount / eligible.length * 100) : 0}"><div class="progress-fill" style="width:${eligible.length ? doneCount / eligible.length * 100 : 0}%"></div></div><div class="button-row"><button class="button small" data-action="go" data-view="plan">Naar leerplan</button><button class="button ghost small" data-action="add-trick">Meer trucs kiezen</button></div></section>
-      ${next ? `<section class="card next-card"><div><span class="eyebrow">Volgende in jullie plan · niveau ${next.niveau}</span><h2>${esc(next.naam)}</h2><p>${esc(personalized(next.doel, dog))}</p>${next.eerstAanleren ? `<span class="help">Voorkennis: ${esc(next.eerstAanleren)} staat eerder in je plan.</span>` : ''}</div><button class="button" data-action="open-trick" data-id="${trickId(next.naam)}">Oefenen</button></section>` : `<section class="card empty-state"><h2>Wat een mooi begin!</h2><p class="subtle">Je hebt alle trucs in dit plan aangevinkt. Kies gerust iets nieuws of neem samen een pauze.</p><button class="button" data-action="add-trick">Meer trucs kiezen</button></section>`}
+      ${next ? `<section class="card next-card"><div><span class="eyebrow">Volgende in jullie plan · truc ${trickNumber(next)} · niveau ${next.niveau}</span><h2>${esc(next.naam)}</h2><p>${esc(personalized(next.doel, dog))}</p>${next.eerstAanleren ? `<span class="help">Voorkennis: ${esc(next.eerstAanleren)} staat eerder in je plan.</span>` : ''}</div><button class="button" data-action="open-trick" data-id="${trickId(next.naam)}">Oefenen</button></section>` : `<section class="card empty-state"><h2>Wat een mooi begin!</h2><p class="subtle">Je hebt alle trucs in dit plan aangevinkt. Kies gerust iets nieuws of neem samen een pauze.</p><button class="button" data-action="add-trick">Meer trucs kiezen</button></section>`}
       <div class="section-heading"><div><h2>Goed om te weten</h2><p>Training die fijn blijft voor jullie allebei</p></div></div>
       <div class="grid"><article class="card stat"><span>Jouw hond</span><strong>${esc(ageText(dog))}</strong><span>${esc(sizeName(dog.size))} · ${esc(isUnknownOrMixed(dog.breed) || ['Kruising', 'Onbekend'].includes(dog.breedCategory) ? 'dichtstbijzijnde illustratietype' : breedLabel(dog.breed))}</span></article><article class="card stat"><span>Leeftijdsfase</span><strong>${esc(ageStageLabel(dog))}</strong><span>${rules.isAdult ? 'Volwassen volgens de gekozen leeftijdsgrens.' : `Rustig opbouwen tot ${rules.adultMonths} maanden.`}</span></article></div>
       ${renderPrivacyNotice()}
@@ -493,14 +498,14 @@
     const plan = getPlan(dog);
     const completed = new Set(dog.completedTricks || []);
     const known = new Set(dog.knownTricks || []);
-    const rows = plan.map((trick, index) => {
+    const rows = plan.map((trick) => {
       const id = trickId(trick.naam);
       const isDone = completed.has(id) || known.has(id);
       const isBlocked = blockedForDog(trick, dog);
       const prerequisite = trick.eerstAanleren;
       const prerequisites = prerequisite
         ? `<p>Vooraf: <button class="plain-link" data-action="open-trick" data-id="${trickId(prerequisite)}">${esc(prerequisite)}</button></p>` : '';
-      return `<li class="plan-row ${isDone ? 'completed' : ''} ${isBlocked ? 'blocked' : ''}"><span class="plan-number">${isDone ? '✓' : index + 1}</span><div><button data-action="open-trick" data-id="${id}">${esc(trick.naam)}</button><p>${esc(personalized(trick.doel, dog))}</p>${prerequisites}</div>
+      return `<li class="plan-row ${isDone ? 'completed' : ''} ${isBlocked ? 'blocked' : ''}" data-trick-id="${id}"><span class="plan-number">${trickNumber(trick)}</span><div><button data-action="open-trick" data-id="${id}">${esc(trick.naam)}</button><p>${esc(personalized(trick.doel, dog))}</p>${prerequisites}</div>
         ${isBlocked ? '<span class="badge blocked">Geblokkeerd</span>' : `<label class="toggle-row" style="margin:0;align-items:center"><input type="checkbox" data-action="mark-known" data-id="${id}" ${isDone ? 'checked' : ''}><span>Kan al</span></label>`}
       </li>`;
     }).join('');
@@ -539,7 +544,7 @@
     const id = trickId(trick.naam);
     const isKnown = known.has(id);
     return `<div class="page"><button class="plain-link" data-action="back-to-plan">← Terug naar leerplan</button><button class="plain-link" data-action="go" data-view="guide">Trainingsuitleg →</button>
-      <span class="eyebrow">Niveau ${trick.niveau} · ${isBlocked ? 'voorlopig geblokkeerd' : 'oefen samen'}</span><h1>${esc(trick.naam)}</h1><p class="subtle">${esc(personalized(trick.doel, dog))}</p>
+      <span class="eyebrow">Truc ${trickNumber(trick)} · niveau ${trick.niveau} · ${isBlocked ? 'voorlopig geblokkeerd' : 'oefen samen'}</span><h1>${esc(trick.naam)}</h1><p class="subtle">${esc(personalized(trick.doel, dog))}</p>
       ${isBlocked ? `<div class="notice warning">Deze truc is voor ${esc(dog.name)} geblokkeerd zolang ${pronouns(dog).subject} een pup is. Je kunt de uitleg bewaren voor later; kies nu een rustige basisvaardigheid.</div>` : ''}
       ${seniorNotice}${extraNotice}
       <div class="training-layout"><div>
@@ -984,7 +989,10 @@
         fetch('./rassen.json').then((response) => { if (!response.ok) throw new Error('rassen.json ontbreekt'); return response.json(); }).catch(() => null),
       ]);
       trickData = loadedTricks;
-      tricks = Array.isArray(loadedTricks.trucs) ? loadedTricks.trucs : [];
+      tricks = Array.isArray(loadedTricks.trucs)
+        ? loadedTricks.trucs.slice().sort((first, second) => first.niveau - second.niveau)
+        : [];
+      trickNumbers = new Map(tricks.map((trick, index) => [trickId(trick.naam), index + 1]));
       breedListLoaded = Boolean(loadedBreeds && Array.isArray(loadedBreeds.rassen) && loadedBreeds.rassen.length === 440);
       breeds = breedListLoaded ? loadedBreeds.rassen : fallbackBreeds.map((naam) => ({ naam, categorie: 'FCI' }));
       if (!tricks.length) throw new Error('De trucdata is leeg.');

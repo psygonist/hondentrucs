@@ -87,6 +87,7 @@ def main():
             assert page.title().startswith('hondentrucs.nl')
             assert page.locator('#hero-title').inner_text() == 'Leer je hond trucs, stap voor stap.'
             assert page.locator('a[href="./training.html"]').count() > 0
+            assert page.locator('[data-dog-cta-label]').all_inner_texts() == ['Stel je hond voor', 'Stel je hond voor']
             assert page.evaluate('Array.from(document.images).every((image) => image.complete && image.naturalWidth > 0)')
             assert not outside_requests, f'Unexpected external requests on homepage: {outside_requests}'
 
@@ -122,6 +123,11 @@ def main():
             auto_known.check()
             choose_tricks(page, 'deur-dicht-doen', 'door-een-hoepel', 'speelgoed-vasthouden')
             assert page.get_by_text('Mila QA', exact=False).count() > 0
+
+            page.goto(base_url, wait_until='networkidle')
+            assert page.locator('[data-dog-cta-label]').all_inner_texts() == ['Verder met Mila QA', 'Verder met Mila QA']
+            page.locator('[data-dog-cta]').first.click()
+            assert page.locator('.page h1').inner_text() == 'Hoi Mila QA en baasje.'
 
             page.locator('.bottom-nav [data-view="plan"]').click()
             assert page.locator('[data-action="mark-known"][data-id="neus-tegen-hand"]').is_checked()

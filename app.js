@@ -804,7 +804,10 @@
     }
     save();
     renderApp();
-    if (advanceToNext && isKnown) window.scrollTo(0, 0);
+    if (advanceToNext && isKnown) {
+      window.scrollTo(0, 0);
+      if (!state.selectedTrickId) window.alert('Van harte gefeliciteerd, jullie hebben het leerplan voltooid!');
+    }
   }
 
   function markStepChanged() {

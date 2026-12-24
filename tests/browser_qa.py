@@ -227,10 +227,13 @@ def main():
             page.locator('.plan-row[data-trick-id="neus-tegen-hand"] > div > [data-action="open-trick"]').click()
             page.locator('[data-action="mark-known"][data-id="neus-tegen-hand"]').click()
             assert page.locator('.page h1').inner_text() == 'Poten op een verhoging'
+            assert not dialogs
             page.locator('[data-action="mark-known"][data-id="poten-op-een-verhoging"]').click()
             assert page.locator('.page h1').inner_text() == 'Op je rug zitten'
+            assert not dialogs
             page.locator('[data-action="mark-known"][data-id="op-je-rug-zitten"]').click()
             assert page.locator('.page h1').inner_text() == 'Het leerplan van Tess QA'
+            assert dialogs == ['Van harte gefeliciteerd, jullie hebben het leerplan voltooid!']
 
             # Invalid and future dates are rejected before profile creation.
             page.locator('.bottom-nav [data-view="profile"]').click()

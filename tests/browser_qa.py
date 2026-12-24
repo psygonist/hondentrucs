@@ -35,6 +35,10 @@ def choose_breed(page, breed, size=None):
         search = page.locator('#breed-search')
         search.fill(breed)
         page.locator(f'[data-action="pick-breed"][data-breed="{breed}"]').click()
+        selected = page.locator('#breed-results [role="option"]').first
+        assert selected.get_attribute('data-breed') == breed
+        assert selected.get_attribute('aria-selected') == 'true'
+        assert selected.locator('small').last.inner_text() == 'Gekozen'
     if size:
         page.locator(f'[data-action="set-size"][data-size="{size}"]').click()
     advance(page)

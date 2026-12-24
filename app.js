@@ -455,7 +455,9 @@
   }
 
   function renderBreedOptions(entries, selectedName) {
-    return entries.map((breed) => `<button class="breed-option ${selectedName === breed.naam ? 'selected' : ''}" role="option" aria-selected="${selectedName === breed.naam}" data-action="pick-breed" data-breed="${esc(breed.naam)}" data-category="${esc(breed.categorie || '')}"><span>${esc(breedLabel(breed.naam))}${breedLabel(breed.naam) !== breed.naam ? `<small> · ${esc(breed.naam)}</small>` : ''}</span><small>${esc(breed.categorie || 'Ras')}</small></button>`).join('') || '<p class="subtle" style="padding:1rem">Geen ras gevonden. Kies gemengd ras, weet ik niet of mijn ras staat er niet bij.</p>';
+    const selected = entries.find((breed) => breed.naam === selectedName);
+    const orderedEntries = selected ? [selected, ...entries.filter((breed) => breed !== selected)] : entries;
+    return orderedEntries.map((breed) => `<button class="breed-option ${selectedName === breed.naam ? 'selected' : ''}" role="option" aria-selected="${selectedName === breed.naam}" data-action="pick-breed" data-breed="${esc(breed.naam)}" data-category="${esc(breed.categorie || '')}"><span>${esc(breedLabel(breed.naam))}${breedLabel(breed.naam) !== breed.naam ? `<small> · ${esc(breed.naam)}</small>` : ''}</span><small>${selectedName === breed.naam ? 'Gekozen' : esc(breed.categorie || 'Ras')}</small></button>`).join('') || '<p class="subtle" style="padding:1rem">Geen ras gevonden. Kies gemengd ras, weet ik niet of mijn ras staat er niet bij.</p>';
   }
 
   function renderTrickPicker(draft) {

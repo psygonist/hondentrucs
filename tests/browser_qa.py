@@ -132,6 +132,15 @@ def main():
             assert page.locator('#hero-title').inner_text() == 'Leer je hond trucs, stap voor stap.'
             page.locator('[data-dog-cta]').first.click()
             assert page.locator('.page h1').inner_text() == 'Hoi Mila QA en baasje.'
+            add_dog_button = page.locator('.topbar [data-action="add-dog"]')
+            assert add_dog_button.inner_text() == 'Hond +'
+            assert add_dog_button.is_visible()
+            assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
+            add_dog_button.click()
+            assert page.locator('.step-meta').inner_text().startswith('Stap 1 van 6')
+            page.locator('[data-action="cancel-onboarding"]').click()
+            assert page.locator('#dog-switcher option').all_text_contents() == ['Mila QA']
+            assert page.locator('.page h1').inner_text() == 'Hoi Mila QA en baasje.'
 
             page.locator('.bottom-nav [data-view="plan"]').click()
             assert page.locator('[data-action="mark-known"][data-id="neus-tegen-hand"]').is_checked()
@@ -189,7 +198,7 @@ def main():
             page.locator('[data-action="save-profile"]').click()
 
             # Aussie: three-year-old male, breed colors, male grammar and hidden full-on step.
-            page.locator('[data-action="add-dog"]').click()
+            page.locator('.page [data-action="add-dog"]').click()
             add_dog(page, 'Aussie QA', 'male', 3, 0, 'Australian Shepherd', 'medium', ('op-je-rug-zitten', 'rol-om'))
             page.locator('.bottom-nav [data-view="plan"]').click()
             page.locator('[data-action="open-trick"][data-id="op-je-rug-zitten"]').click()
@@ -205,7 +214,7 @@ def main():
                 assert coat in coat_text
 
             # Duke: very large senior, windhound illustration and advice on four tricks.
-            page.locator('[data-action="add-dog"]').click()
+            page.locator('.page [data-action="add-dog"]').click()
             add_dog(page, 'Duke QA', 'male', 6, 0, 'Duitse Dog, blauw', 'veryLarge', (
                 'door-een-hoepel', 'poten-op-een-verhoging', 'rol-om', 'op-je-rug-zitten',
             ))
@@ -220,7 +229,7 @@ def main():
 
             # A consenting adult small dog alone gets the source's full-on exception.
             page.locator('.bottom-nav [data-view="profile"]').click()
-            page.locator('[data-action="add-dog"]').click()
+            page.locator('.page [data-action="add-dog"]').click()
             add_dog(page, 'Tess QA', 'female', 4, 0, 'Chihuahua, korthaar', 'small', ('op-je-rug-zitten',))
             page.locator('.bottom-nav [data-view="plan"]').click()
             page.locator('[data-action="open-trick"][data-id="op-je-rug-zitten"]').click()
@@ -241,7 +250,7 @@ def main():
 
             # Invalid and future dates are rejected before profile creation.
             page.locator('.bottom-nav [data-view="profile"]').click()
-            page.locator('[data-action="add-dog"]').click()
+            page.locator('.page [data-action="add-dog"]').click()
             advance(page)
             page.locator('#draft-name').fill('Date QA')
             advance(page)

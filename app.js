@@ -385,6 +385,7 @@
       </a>
       <label class="visually-hidden" for="dog-switcher">Actieve hond</label>
       <select class="dog-switcher" id="dog-switcher" data-action="switch-dog">${dogOptions}</select>
+      <button class="top-add-dog" data-action="add-dog">Hond +</button>
       <button class="top-link" data-action="go" data-view="guide">Trainingsuitleg</button>
       <button class="top-link" data-action="go" data-view="profile">Profiel</button>
     </div></header>`;

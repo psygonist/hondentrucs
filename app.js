@@ -464,6 +464,24 @@
     return orderedEntries.map((breed) => `<button class="breed-option ${selectedName === breed.naam ? 'selected' : ''}" role="option" aria-selected="${selectedName === breed.naam}" data-action="pick-breed" data-breed="${esc(breed.naam)}" data-category="${esc(breed.categorie || '')}"><span>${esc(breedLabel(breed.naam))}${breedLabel(breed.naam) !== breed.naam ? `<small> · ${esc(breed.naam)}</small>` : ''}</span><small>${selectedName === breed.naam ? 'Gekozen' : esc(breed.categorie || 'Ras')}</small></button>`).join('') || '<p class="subtle" style="padding:1rem">Geen ras gevonden. Kies gemengd ras, weet ik niet of mijn ras staat er niet bij.</p>';
   }
 
+  function renderPrerequisiteChoices(draft) {
+    const selected = new Set(draft.selectedTricks || []);
+    const known = new Set(draft.knownTricks || []);
+    const prerequisites = getPlan(draft).filter((trick) => !selected.has(trickId(trick.naam)));
+    if (!prerequisites.length) {
+      return '<p class="help">Kies hierboven een truc met voorkennis; de automatisch toegevoegde trucs verschijnen hier.</p>';
+    }
+    return prerequisites.map((trick) => {
+      const id = trickId(trick.naam);
+      return `<div class="trick-choice prerequisite-choice"><span><strong>${trickNumber(trick)} · ${esc(trick.naam)}</strong><small>Automatisch toegevoegd als voorkennis</small></span><label class="toggle-row"><input type="checkbox" data-action="onboarding-known" data-id="${id}" ${known.has(id) ? 'checked' : ''}><span>Kan al</span></label></div>`;
+    }).join('');
+  }
+
+  function updatePrerequisiteChoices(draft) {
+    const container = document.getElementById('prerequisite-tricks');
+    if (container) container.innerHTML = renderPrerequisiteChoices(draft);
+  }
+
   function renderTrickPicker(draft) {
     const plannedTricks = new Set(getPlan(draft).map((trick) => trickId(trick.naam)));
     const grouped = [1, 2, 3].map((level) => {
@@ -478,7 +496,7 @@
     }).join('');
     return `<span class="eyebrow">Jullie kiezen het tempo</span><h1 id="onboarding-title">Welke trucs lijken jullie leuk?</h1><p>Kies een paar favorieten. Voorkennis komt automatisch in de juiste volgorde in het plan. Je kunt later altijd meer kiezen.</p>
       ${!ageRules(draft).isAdult ? '<div class="notice warning">Voor een pup houden we fysieke trucs rustig. “Op je rug zitten” is geblokkeerd; de hoepel blijft op de grond en wordt niet opgetild.</div>' : ''}
-      ${grouped}<div class="inline-alert" id="step-error" role="alert"></div>`;
+      ${grouped}<section class="card prerequisite-knowledge" id="prerequisite-knowledge"><h2>Welke voorkennis heeft ${esc(draft.name)} al?</h2><p>De trucs hieronder zijn automatisch toegevoegd omdat ze nodig zijn voor jullie gekozen trucs. Vink “Kan al” aan als ${esc(draft.name)} ze al beheerst.</p><div id="prerequisite-tricks">${renderPrerequisiteChoices(draft)}</div></section><div class="inline-alert" id="step-error" role="alert"></div>`;
   }
 
   function renderDashboard(dog) {
@@ -694,8 +712,8 @@
       coat: draft.coat || (breedName === 'Australian Shepherd' ? 'Red-Tri' : 'Goud'),
       bodyType: isUnknownOrMixed(draft.breed) ? 'mixed' : inferBodyType(breedName),
       selectedTricks: [...new Set(draft.selectedTricks)],
-      knownTricks: [...new Set([...(previousDog?.knownTricks || []), ...draft.knownTricks])],
-      completedTricks: previousDog?.completedTricks || [],
+      knownTricks: [...new Set(draft.knownTricks)],
+      completedTricks: (previousDog?.completedTricks || []).filter((id) => draft.knownTricks.includes(id)),
       clicks: previousDog?.clicks || 0,
       clickerEnabled: previousDog?.clickerEnabled !== false,
       vetApproval: Boolean(previousDog?.vetApproval),
@@ -721,7 +739,7 @@
         birthMode: dog.birthMode || 'estimate', day: '', month: '', year: '',
         estimatedYears: String(dog.estimatedYears || 0), estimatedMonths: String(dog.estimatedMonths || 4),
         breed: dog.breed, breedCategory: dog.breedCategory || '', size: dog.size,
-        coat: dog.coat, selectedTricks: [...(dog.selectedTricks || [])], knownTricks: [...(dog.knownTricks || [])],
+        coat: dog.coat, selectedTricks: [...(dog.selectedTricks || [])], knownTricks: [...new Set([...(dog.knownTricks || []), ...(dog.completedTricks || [])])],
       };
       if (dog.birthMode === 'date' && dog.birthDate) {
         [onboarding.draft.year, onboarding.draft.month, onboarding.draft.day] = dog.birthDate.split('-');
@@ -890,6 +908,15 @@
       if (target.checked) selected.add(target.value);
       else selected.delete(target.value);
       draft.selectedTricks = [...selected];
+      updatePrerequisiteChoices(draft);
+      markStepChanged();
+      return;
+    }
+    if (draft && target.matches('[data-action="onboarding-known"]')) {
+      const known = new Set(draft.knownTricks || []);
+      if (target.checked) known.add(target.dataset.id);
+      else known.delete(target.dataset.id);
+      draft.knownTricks = [...known];
       markStepChanged();
       return;
     }

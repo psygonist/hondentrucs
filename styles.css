@@ -117,6 +117,11 @@ p { line-height: 1.65; }
 .trick-choice input { width: 21px; height: 21px; accent-color: var(--red); }
 .trick-choice small { display: block; margin-top: .25rem; color: var(--muted); line-height: 1.4; }
 .trick-choice.is-blocked { opacity: .57; }
+.prerequisite-knowledge { margin-top: 1.5rem; }
+.prerequisite-knowledge h2 { margin-bottom: .35rem; }
+.prerequisite-knowledge > p { color: var(--muted); }
+.prerequisite-choice { grid-template-columns: minmax(0,1fr) auto; align-items: center; }
+.prerequisite-choice .toggle-row { align-items: center; margin: 0; white-space: nowrap; }
 .badge { display: inline-flex; align-items: center; padding: .25rem .55rem; border-radius: 999px; background: var(--rose); color: var(--red-dark); font-size: .74rem; font-weight: 700; white-space: nowrap; }
 .badge.done { background: var(--sage); color: #41553c; }
 .badge.blocked { background: #f3dfda; color: #762f26; }

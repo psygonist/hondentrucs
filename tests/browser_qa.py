@@ -109,16 +109,22 @@ def main():
                 'Achteruit lopen', 'Kiekeboe (kin op je hand)', 'Deur dicht doen', 'Apporteren',
                 'Opruimen in de mand', 'Rol om', 'Door een hoepel', 'Op je rug zitten',
             ]
-            picker_tricks = page.locator('.trick-choice strong').all_inner_texts()
+            picker_tricks = page.locator('label.trick-choice:has([data-action="select-trick"]) strong').all_inner_texts()
             assert picker_tricks == [f'{number:02} · {name}' for number, name in enumerate(expected_tricks, 1)]
             assert page.locator('.trick-level').all_inner_texts() == ['Niveau 1', 'Niveau 2', 'Niveau 3']
             hoop = page.locator('[data-action="select-trick"][value="door-een-hoepel"]')
             back = page.locator('[data-action="select-trick"][value="op-je-rug-zitten"]')
             assert not hoop.is_disabled() and back.is_disabled()
+            hoop.check()
+            assert page.get_by_role('heading', name='Welke voorkennis heeft Mila QA al?').count() == 1
+            auto_known = page.locator('#prerequisite-knowledge [data-action="onboarding-known"][data-id="neus-tegen-hand"]')
+            assert auto_known.count() == 1
+            auto_known.check()
             choose_tricks(page, 'deur-dicht-doen', 'door-een-hoepel', 'speelgoed-vasthouden')
             assert page.get_by_text('Mila QA', exact=False).count() > 0
 
             page.locator('.bottom-nav [data-view="plan"]').click()
+            assert page.locator('[data-action="mark-known"][data-id="neus-tegen-hand"]').is_checked()
             plan_text = page.locator('.plan-list').inner_text()
             learning_order = ['Neus tegen hand', 'Doelschijfje aanraken', 'Speelgoed vasthouden', 'Deur dicht doen']
             learning_positions = [plan_text.index(name) for name in learning_order]

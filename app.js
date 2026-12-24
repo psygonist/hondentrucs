@@ -465,11 +465,12 @@
   }
 
   function renderTrickPicker(draft) {
+    const plannedTricks = new Set(getPlan(draft).map((trick) => trickId(trick.naam)));
     const grouped = [1, 2, 3].map((level) => {
       const entries = tricks.filter((trick) => trick.niveau === level);
       return `<div class="trick-level">Niveau ${level}</div>${entries.map((trick) => {
         const id = trickId(trick.naam);
-        const checked = draft.selectedTricks.includes(id);
+        const checked = plannedTricks.has(id);
         const blocked = blockedForDog(trick, draft);
         const precondition = trick.eerstAanleren ? `Eerst: ${trick.eerstAanleren} (wordt automatisch toegevoegd)` : 'Geen voorkennis nodig';
         return `<label class="trick-choice ${blocked ? 'is-blocked' : ''}"><input type="checkbox" data-action="select-trick" value="${id}" ${checked ? 'checked' : ''} ${blocked ? 'disabled' : ''}><span><strong>${trickNumber(trick)} · ${esc(trick.naam)}</strong><small>${esc(personalized(trick.doel, draft))}<br>${esc(precondition)}${blocked ? '<br>Deze truc is voorlopig geblokkeerd voor een pup.' : ''}</small></span><span class="badge">${checked ? 'Gekozen' : `Niv. ${trick.niveau}`}</span></label>`;

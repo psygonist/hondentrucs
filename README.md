@@ -1,6 +1,8 @@
-# Trucschool
+# hondentrucs.nl
 
 Een Nederlandstalige, mobiele hondentrainingssite. De app is volledig statisch en gebruikt alleen `localStorage` in de browser. Er zijn geen accounts, tracking, database of serverfuncties.
+
+`index.html` is de statische startpagina; de interactieve trainingsapp staat op `training.html`. De Macaly-startpagina is lokaal opgebouwd uit de gepubliceerde pagina-inhoud en meegeleverde afbeeldingen. De externe Macaly-runtime en analytics worden niet geladen.
 
 ## Lokaal bekijken
 

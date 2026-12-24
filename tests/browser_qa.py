@@ -80,6 +80,13 @@ def main():
             page.on('dialog', lambda dialog: (dialogs.append(dialog.message), dialog.accept()))
 
             page.goto(base_url, wait_until='networkidle')
+            assert page.title().startswith('hondentrucs.nl')
+            assert page.locator('#hero-title').inner_text() == 'Leer je hond trucs, stap voor stap.'
+            assert page.locator('a[href="./training.html"]').count() > 0
+            assert page.evaluate('Array.from(document.images).every((image) => image.complete && image.naturalWidth > 0)')
+            assert not outside_requests, f'Unexpected external requests on homepage: {outside_requests}'
+
+            page.goto(f'{base_url}/training.html', wait_until='networkidle')
             assert page.locator('.step-meta').inner_text().startswith('Stap 1 van 6')
 
             # Mila: four-month-old mixed small dog; test chains, puppy blocks and persistence.

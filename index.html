@@ -3,22 +3,141 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#7b352a">
-    <meta name="description" content="Leer samen met jouw hond 25 leuke trucs, stap voor stap en op jullie eigen tempo.">
-    <title>Trucschool — samen leren, samen plezier</title>
+    <meta name="theme-color" content="#713228">
+    <meta name="description" content="Leer samen met jouw hond 25 trucs, stap voor stap en op jullie eigen tempo. Zonder account of tracking.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self' data:; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <title>hondentrucs.nl — een rustige leerschool voor jou en je hond</title>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <link rel="manifest" href="./manifest.webmanifest">
     <link rel="stylesheet" href="./styles.css">
-    <script defer src="./app.js"></script>
   </head>
-  <body>
-    <a class="skip-link" href="#app">Ga naar de inhoud</a>
-    <div id="app" aria-live="polite" aria-busy="true">
-      <div class="loading-screen">
-        <span class="brand-mark" aria-hidden="true">T</span>
-        <p>Trucschool is zo klaar…</p>
+  <body class="landing-body">
+    <a class="skip-link" href="#main">Ga naar de inhoud</a>
+    <header class="landing-header">
+      <div class="landing-header-inner">
+        <a class="landing-brand" href="./" aria-label="hondentrucs.nl, startpagina">
+          <span class="brand-mark" aria-hidden="true">H</span>
+          <span>hondentrucs.nl</span>
+        </a>
+        <nav class="landing-nav" aria-label="Hoofdnavigatie">
+          <a href="#trucs">25 trucs</a>
+          <a href="#zo-werkt-het">Zo werkt het</a>
+          <a href="#veilig">Veilig trainen</a>
+          <a class="button small" href="./training.html">Stel je hond voor</a>
+        </nav>
       </div>
-    </div>
-    <noscript>Voor Trucschool heb je JavaScript nodig. Er worden geen gegevens naar een server gestuurd.</noscript>
+    </header>
+
+    <main id="main" class="landing-main">
+      <section class="landing-hero" aria-labelledby="hero-title">
+        <div class="landing-hero-copy">
+          <p class="eyebrow">Voor elke hond, elk tempo</p>
+          <h1 id="hero-title">Leer je hond trucs, stap voor stap.</h1>
+          <p class="landing-lead">Van een eerste “Zit” tot de deur dicht doen: 25 rustig opgebouwde trucs, met de voorkennis die je hond nodig heeft. Duidelijk uitgelegd, met aandacht voor wat je hond aankan.</p>
+          <div class="landing-actions">
+            <a class="button" href="./training.html">Stel je hond voor <span aria-hidden="true">→</span></a>
+            <a class="button ghost" href="#trucs">Bekijk de 25 trucs</a>
+          </div>
+          <ul class="landing-promises" aria-label="Belangrijke eigenschappen">
+            <li>Geen account nodig</li>
+            <li>Alles blijft in je browser</li>
+            <li>Veilige grenzen per leeftijd</li>
+          </ul>
+        </div>
+        <div class="landing-hero-visual">
+          <img class="landing-hero-image" src="./assets/generated-qXqdf_Mq.png" alt="Een vrouw zit rustig op de vloer naast haar hond in een warme woonkamer en oefent een truc.">
+          <div class="landing-plan-preview">
+            <span class="eyebrow">Voorbeeld leerplan</span>
+            <strong>Mila’s week</strong>
+            <ol>
+              <li>Naam en aandacht</li>
+              <li>Zit</li>
+              <li>Blijf <span>Nu oefenen</span></li>
+            </ol>
+            <div class="landing-preview-note"><span aria-hidden="true">✓</span> Klikker ingebouwd<br><small>Markeer direct het goede moment</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="landing-stats" aria-label="Over hondentrucs.nl">
+        <article class="landing-stat"><strong>25</strong><span>trucs met stap-voor-stap uitleg</span></article>
+        <article class="landing-stat"><strong>3</strong><span>niveaus, van basis tot kunstje</span></article>
+        <article class="landing-stat"><strong>440</strong><span>rassen en kruisingen in de lijst</span></article>
+        <article class="landing-stat"><strong>0</strong><span>accounts en tracking</span></article>
+      </section>
+
+      <section id="trucs" class="landing-section" aria-labelledby="tricks-title">
+        <div class="landing-section-heading">
+          <div><p class="eyebrow">Het aanbod</p><h2 id="tricks-title">Van eerste naam tot kunstje</h2></div>
+          <p>Elke truc bestaat uit kleine, haalbare stappen. Voorkennis bouwen we automatisch op, zodat je rustig verder kunt zonder gaten in de basis.</p>
+        </div>
+        <div class="landing-levels">
+          <article class="landing-level">
+            <p class="landing-level-label">Niveau 1 <span>9 trucs</span></p>
+            <h3>Basis</h3>
+            <p>Aandacht, zitten, blijven en de eerste signalen.</p>
+            <ol class="landing-trick-list">
+              <li><span>01</span>Naam en aandacht</li><li><span>02</span>Zit</li><li><span>03</span>Af</li><li><span>04</span>Blijf</li><li><span>05</span>Hier</li><li><span>06</span>Neus tegen hand</li><li><span>07</span>Poot geven</li><li><span>09</span>Draai</li><li><span>10</span>Tussen je benen</li>
+            </ol>
+          </article>
+          <article class="landing-level">
+            <p class="landing-level-label">Niveau 2 <span>10 trucs</span></p>
+            <h3>Verdieping</h3>
+            <p>Trucs die voortbouwen op een stevige basis.</p>
+            <ol class="landing-trick-list">
+              <li><span>08</span>High five</li><li><span>11</span>Slalom door je benen</li><li><span>12</span>Poten op een verhoging</li><li><span>13</span>Ga naar je mat</li><li><span>14</span>Doelschijfje aanraken</li><li><span>16</span>Speelgoed vasthouden</li><li><span>17</span>Los</li><li><span>20</span>Buigen</li><li><span>22</span>Achteruit lopen</li><li><span>23</span>Kiekeboe (kin op je hand)</li>
+            </ol>
+          </article>
+          <article class="landing-level">
+            <p class="landing-level-label">Niveau 3 <span>6 trucs</span></p>
+            <h3>Kunstjes</h3>
+            <p>Voor als je hond klaar is voor iets bijzonders.</p>
+            <ol class="landing-trick-list">
+              <li><span>15</span>Deur dicht doen</li><li><span>18</span>Apporteren</li><li><span>19</span>Opruimen in de mand</li><li><span>21</span>Rol om</li><li><span>24</span>Door een hoepel</li><li><span>25</span>Op je rug zitten</li>
+            </ol>
+          </article>
+        </div>
+        <div class="landing-center-action"><p>Niet zeker waar je moet beginnen? Vertel ons over je hond. We zetten de trucs in de juiste volgorde voor je klaar.</p><a class="button" href="./training.html">Maak mijn leerplan <span aria-hidden="true">→</span></a></div>
+      </section>
+
+      <section id="zo-werkt-het" class="landing-section landing-how" aria-labelledby="how-title">
+        <div class="landing-section-heading">
+          <div><p class="eyebrow">Persoonlijk leerplan</p><h2 id="how-title">Een rustig plan, geen haast</h2></div>
+          <p>Je hoeft geen trainer te zijn. Je krijgt per truc precies te zien wat je doet, waar je op let en wat je doet als het even niet lukt.</p>
+        </div>
+        <div class="landing-how-grid">
+          <ol class="landing-steps">
+            <li><span>01</span><div><h3>Vertel over je hond</h3><p>Naam, leeftijd, ras en formaat. Zo passen de uitleg en avatar bij jouw hond.</p></div></li>
+            <li><span>02</span><div><h3>Kies waar je wilt starten</h3><p>De trucs die je hond eerst nodig heeft, voegen we automatisch toe.</p></div></li>
+            <li><span>03</span><div><h3>Oefen in korte sessies</h3><p>Volg de genummerde stappen, bekijk veelgemaakte fouten en gebruik de klikker.</p></div></li>
+            <li><span>04</span><div><h3>Vink af wat lukt</h3><p>Je voortgang blijft op dit apparaat bewaard, zodat je steeds weet wat de volgende stap is.</p></div></li>
+          </ol>
+          <figure class="landing-photo-card"><img src="./assets/generated-AksrhzdQ.png" alt="Een open notitieboek met een handgeschreven leerpad voor hondentraining, naast een kopje koffie."><figcaption>Altijd in de juiste volgorde</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="veilig" class="landing-section" aria-labelledby="safe-title">
+        <div class="landing-section-heading">
+          <div><p class="eyebrow">Veilig en met aandacht</p><h2 id="safe-title">Meegroeien met je hond</h2></div>
+          <p>Een pup leert anders dan een volwassen hond, en een senior verdient extra zorg. hondentrucs.nl houdt daar rekening mee, zonder je iets te laten overslaan.</p>
+        </div>
+        <div class="landing-care-grid">
+          <article class="landing-care-card"><img src="./assets/generated-L84GjMql.png" alt="Een hond raakt met zijn neus een hand aan waarin een klikker ligt."><div><h3>Klikker en beloning, op het juiste moment</h3><p>De ingebouwde klikker markeert precies het moment waarop je hond het goed doet. Je kunt ook zonder klikker werken, met het woord “Ja”.</p><ul><li>Grote tikvlakken en toetsenbordbediening</li><li>Waarschuwingen staan bij de truc</li></ul></div></article>
+          <article class="landing-care-card"><img src="./assets/generated-otr7kU99.png" alt="Een oudere hond ligt ontspannen op een trainingsmat in een zonnige kamer."><div><h3>Extra zorg voor pups en senioren</h3><p>Onder de 12 maanden, of 18 maanden bij grote rassen, slaan we zware belasting over. Bij senioren krijg je bij extra belasting eerst het advies je dierenarts te raadplegen.</p><div class="landing-age-notes"><p><strong>Pup</strong><br>Geen “Op je rug zitten” en geen hoepel optillen.</p><p><strong>Senior</strong><br>Eerst overleggen met je dierenarts bij extra belasting.</p></div></div></article>
+        </div>
+      </section>
+
+      <section class="landing-privacy" aria-labelledby="privacy-title">
+        <div><p class="eyebrow">Van jou, en van niemand anders</p><h2 id="privacy-title">Geen account. Geen tracking.</h2><p>Je honden, voortgang en leerplan blijven alleen in deze browser. De trainingsapp bewaart gegevens lokaal op je apparaat en biedt in je profiel een optie om ze te wissen.</p></div>
+        <a class="button light" href="./training.html">Begin met jouw hond <span aria-hidden="true">→</span></a>
+      </section>
+    </main>
+
+    <footer class="landing-footer">
+      <a class="landing-brand" href="./"><span class="brand-mark" aria-hidden="true">H</span><span>hondentrucs.nl</span></a>
+      <p>Een rustige leerschool voor jou en je hond.</p>
+      <p>Rassenlijst gebaseerd op de rassenlijst van Houden van Honden (Raad van Beheer). De lijst kan wijzigen en is niet volledig voor alle kruisingen.</p>
+      <a href="./training.html">Open de trainingsapp</a>
+    </footer>
   </body>
 </html>

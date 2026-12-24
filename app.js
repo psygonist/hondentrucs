@@ -351,8 +351,8 @@
   function renderHeader(dog) {
     const dogOptions = state.dogs.map((item) => `<option value="${esc(item.id)}" ${item.id === dog.id ? 'selected' : ''}>${esc(item.name)}</option>`).join('');
     return `<header class="topbar"><div class="topbar-inner">
-      <a class="brand" href="#" data-action="go" data-view="dashboard" aria-label="Trucschool, dashboard">
-        <span class="brand-mark" aria-hidden="true">T</span><span class="brand-copy"><strong>Trucschool</strong><span>kleine stappen, grote staarten</span></span>
+      <a class="brand" href="#" data-action="go" data-view="dashboard" aria-label="hondentrucs.nl, dashboard">
+        <span class="brand-mark" aria-hidden="true">H</span><span class="brand-copy"><strong>hondentrucs.nl</strong><span>kleine stappen, grote staarten</span></span>
       </a>
       <label class="visually-hidden" for="dog-switcher">Actieve hond</label>
       <select class="dog-switcher" id="dog-switcher" data-action="switch-dog">${dogOptions}</select>
@@ -375,7 +375,7 @@
     const titles = ['Welkom', 'Naam', 'Geslacht', 'Leeftijd', 'Ras en formaat', 'Trucs kiezen'];
     const progress = step === 0 ? 0 : (step / 5) * 100;
     root.innerHTML = `<div class="onboarding-wrap">
-      <div class="onboarding-top"><a class="brand" href="#" aria-label="Trucschool"><span class="brand-mark" aria-hidden="true">T</span><span class="brand-copy"><strong>Trucschool</strong><span>samen leren, samen plezier</span></span></a>${onboarding.mode !== 'new' ? '<button class="plain-link" data-action="cancel-onboarding">Annuleren</button>' : ''}</div>
+      <div class="onboarding-top"><a class="brand" href="#" aria-label="hondentrucs.nl"><span class="brand-mark" aria-hidden="true">H</span><span class="brand-copy"><strong>hondentrucs.nl</strong><span>samen leren, samen plezier</span></span></a>${onboarding.mode !== 'new' ? '<button class="plain-link" data-action="cancel-onboarding">Annuleren</button>' : ''}</div>
       <p class="step-meta">Stap ${step + 1} van 6 · ${titles[step]}</p><div class="step-track" role="progressbar" aria-label="Voortgang kennismaking" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(progress)}"><span style="width:${progress}%"></span></div>
       <section class="step-panel" aria-labelledby="onboarding-title">${renderOnboardingStep(step, draft)}</section>
       <div class="onboarding-actions">${step > 0 ? '<button class="button ghost" data-action="onboarding-back">← Terug</button>' : '<span></span>'}<button class="button" data-action="onboarding-next">${step === 5 ? 'Maak mijn leerplan' : step === 0 ? 'Ik ken mijn hond, we beginnen' : 'Verder'} <span aria-hidden="true">→</span></button></div>
@@ -970,7 +970,7 @@
       if (!tricks.length) throw new Error('De trucdata is leeg.');
       renderApp();
     } catch (_error) {
-      root.innerHTML = `<div class="onboarding-wrap"><span class="brand-mark" aria-hidden="true">T</span><h1>Trucschool is nog niet klaar</h1><p>De lokale trainingsdata kan niet worden geladen. Gebruik een statische server en controleer of <code>trucs.json</code> aanwezig is.</p><button class="button" onclick="window.location.reload()">Opnieuw proberen</button><p class="help">Er is geen serverfunctie nodig; de server levert alleen de lokale bestanden.</p></div>`;
+      root.innerHTML = `<div class="onboarding-wrap"><span class="brand-mark" aria-hidden="true">H</span><h1>hondentrucs.nl is nog niet klaar</h1><p>De lokale trainingsdata kan niet worden geladen. Gebruik een statische server en controleer of <code>trucs.json</code> aanwezig is.</p><button class="button" onclick="window.location.reload()">Opnieuw proberen</button><p class="help">Er is geen serverfunctie nodig; de server levert alleen de lokale bestanden.</p></div>`;
     }
   }
 

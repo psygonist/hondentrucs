@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Trucschool">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="hondentrucs.nl">
   <rect width="64" height="64" rx="20" fill="#7b352a"/>
-  <path d="M17 20h30v7H36v23h-8V27H17z" fill="#fff8ed"/>
+  <path d="M17 16h7v13h16V16h7v32h-7V36H24v12h-7z" fill="#fff8ed"/>
   <circle cx="46" cy="43" r="5" fill="#d5a26c"/>
 </svg>

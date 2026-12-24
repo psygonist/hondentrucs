@@ -101,14 +101,14 @@ def main():
             hoop = page.locator('[data-action="select-trick"][value="door-een-hoepel"]')
             back = page.locator('[data-action="select-trick"][value="op-je-rug-zitten"]')
             assert not hoop.is_disabled() and back.is_disabled()
-            choose_tricks(page, 'deur-dicht-doen', 'door-een-hoepel')
+            choose_tricks(page, 'deur-dicht-doen', 'door-een-hoepel', 'speelgoed-vasthouden')
             assert page.get_by_text('Mila QA', exact=False).count() > 0
 
             page.locator('.bottom-nav [data-view="plan"]').click()
             plan_text = page.locator('.plan-list').inner_text()
-            chain_names = ['Neus tegen hand', 'Doelschijfje aanraken', 'Deur dicht doen']
-            chain_positions = [plan_text.index(name) for name in chain_names]
-            assert chain_positions == sorted(chain_positions), 'Prerequisites are not in learning order'
+            learning_order = ['Neus tegen hand', 'Doelschijfje aanraken', 'Speelgoed vasthouden', 'Deur dicht doen']
+            learning_positions = [plan_text.index(name) for name in learning_order]
+            assert learning_positions == sorted(learning_positions), 'Tricks are not shown in chronological learning order'
             page.locator('.bottom-nav [data-view="dashboard"]').click()
             assert 'dichtstbijzijnde illustratietype' in page.locator('.page').inner_text()
             page.locator('.bottom-nav [data-view="plan"]').click()

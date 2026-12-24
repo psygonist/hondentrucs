@@ -335,17 +335,37 @@
   function getPlan(dog) {
     const selected = new Set(dog?.selectedTricks || []);
     const byName = new Map(tricks.map((trick) => [trick.naam.toLocaleLowerCase('nl'), trick]));
+    const expanded = new Set();
     function addPrerequisite(name) {
       if (!name) return;
       const parent = byName.get(name.toLocaleLowerCase('nl'));
       if (!parent) return;
       const id = trickId(parent.naam);
-      if (selected.has(id)) return;
-      selected.add(id);
+      if (expanded.has(id)) return;
+      expanded.add(id);
       addPrerequisite(parent.eerstAanleren);
+      selected.add(id);
     }
     (dog?.selectedTricks || []).forEach((id) => addPrerequisite(trickById(id)?.eerstAanleren));
-    return tricks.filter((trick) => selected.has(trickId(trick.naam)));
+    const plan = tricks.filter((trick) => selected.has(trickId(trick.naam)));
+    const sourceOrder = new Map(tricks.map((trick, index) => [trickId(trick.naam), index]));
+    const ordered = [];
+    const added = new Set();
+    const visiting = new Set();
+    function addInLearningOrder(trick) {
+      const id = trickId(trick.naam);
+      if (added.has(id) || visiting.has(id)) return;
+      visiting.add(id);
+      const parent = byName.get(trick.eerstAanleren?.toLocaleLowerCase('nl'));
+      if (parent && selected.has(trickId(parent.naam))) addInLearningOrder(parent);
+      visiting.delete(id);
+      added.add(id);
+      ordered.push(trick);
+    }
+    plan.sort((first, second) => first.niveau - second.niveau
+      || sourceOrder.get(trickId(first.naam)) - sourceOrder.get(trickId(second.naam)))
+      .forEach(addInLearningOrder);
+    return ordered;
   }
 
   function renderHeader(dog) {

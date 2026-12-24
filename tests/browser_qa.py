@@ -128,6 +128,10 @@ def main():
             assert page.locator('[data-dog-cta-label]').all_inner_texts() == ['Verder met Mila QA', 'Verder met Mila QA']
             page.locator('[data-dog-cta]').first.click()
             assert page.locator('.page h1').inner_text() == 'Hoi Mila QA en baasje.'
+            page.locator('.topbar .brand').click()
+            assert page.locator('#hero-title').inner_text() == 'Leer je hond trucs, stap voor stap.'
+            page.locator('[data-dog-cta]').first.click()
+            assert page.locator('.page h1').inner_text() == 'Hoi Mila QA en baasje.'
 
             page.locator('.bottom-nav [data-view="plan"]').click()
             assert page.locator('[data-action="mark-known"][data-id="neus-tegen-hand"]').is_checked()

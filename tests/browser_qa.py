@@ -149,6 +149,8 @@ def main():
             assert page.locator('.next-card h2').inner_text() == 'Doelschijfje aanraken'
             page.locator('[data-action="open-next"]').click()
             assert page.locator('.page h1').inner_text() == 'Doelschijfje aanraken'
+            page.locator('[data-action="mark-known"][data-id="doelschijfje-aanraken"]').click()
+            assert page.locator('.page h1').inner_text() == 'Speelgoed vasthouden'
             page.locator('.bottom-nav [data-view="dashboard"]').click()
             assert 'dichtstbijzijnde illustratietype' in page.locator('.page').inner_text()
             page.locator('.bottom-nav [data-view="plan"]').click()
@@ -221,6 +223,14 @@ def main():
             assert 'Alleen na akkoord van de dierenarts' not in page.locator('.detail-list').inner_text()
             page.locator('[data-action="vet-approval"]').check()
             assert 'Alleen na akkoord van de dierenarts' in page.locator('.detail-list').inner_text()
+            page.locator('[data-action="back-to-plan"]').click()
+            page.locator('.plan-row[data-trick-id="neus-tegen-hand"] > div > [data-action="open-trick"]').click()
+            page.locator('[data-action="mark-known"][data-id="neus-tegen-hand"]').click()
+            assert page.locator('.page h1').inner_text() == 'Poten op een verhoging'
+            page.locator('[data-action="mark-known"][data-id="poten-op-een-verhoging"]').click()
+            assert page.locator('.page h1').inner_text() == 'Op je rug zitten'
+            page.locator('[data-action="mark-known"][data-id="op-je-rug-zitten"]').click()
+            assert page.locator('.page h1').inner_text() == 'Het leerplan van Tess QA'
 
             # Invalid and future dates are rejected before profile creation.
             page.locator('.bottom-nav [data-view="profile"]').click()

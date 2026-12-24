@@ -782,7 +782,7 @@
     window.scrollTo(0, 0);
   }
 
-  function toggleKnown(id, isKnown) {
+  function toggleKnown(id, isKnown, advanceToNext = false) {
     const dog = activeDog();
     if (!dog) return;
     const set = new Set(dog.knownTricks || []);
@@ -796,6 +796,12 @@
     }
     dog.knownTricks = [...set];
     dog.completedTricks = [...completed];
+    if (advanceToNext && isKnown) {
+      const completedTricks = new Set([...dog.completedTricks, ...dog.knownTricks]);
+      const next = getPlan(dog).find((trick) => !blockedForDog(trick, dog) && !completedTricks.has(trickId(trick.naam)));
+      state.selectedTrickId = next ? trickId(next.naam) : null;
+      if (!next) state.view = 'plan';
+    }
     save();
     renderApp();
   }
@@ -929,7 +935,7 @@
       return;
     }
     if (target.matches('[data-action="mark-known"]')) {
-      toggleKnown(target.dataset.id, target.checked);
+      toggleKnown(target.dataset.id, target.checked, target.checked && state.selectedTrickId === target.dataset.id);
       return;
     }
     if (target.matches('[data-action="clicker-toggle"]')) {

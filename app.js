@@ -217,6 +217,10 @@
     return sizes.find((item) => item.id === size)?.label || 'Middelgroot';
   }
 
+  function sizeAdjective(size) {
+    return ({ small: 'Kleine', medium: 'Middelgrote', large: 'Grote', veryLarge: 'Zeer grote' })[size] || 'Middelgrote';
+  }
+
   function inferSize(breedName) {
     if (sizeAliases[breedName]) return sizeAliases[breedName];
     const name = (breedName || '').toLowerCase();
@@ -483,7 +487,7 @@
     const doneCount = eligible.filter((trick) => completed.has(trickId(trick.naam))).length;
     const next = eligible.find((trick) => !completed.has(trickId(trick.naam)));
     const rules = ageRules(dog);
-    const seniorNotice = rules.isSenior ? `<div class="notice sage"><strong>Senioradvies voor ${esc(dog.name)}.</strong> ${esc(sizeName(dog.size))}e honden gelden vanaf ${['large', 'veryLarge'].includes(dog.size) ? '6' : '8'} jaar als senior. Kies voor sprongen, rollen en steunen alleen rustige varianten; overleg bij twijfel met je dierenarts.</div>` : '';
+    const seniorNotice = rules.isSenior ? `<div class="notice sage"><strong>Senioradvies voor ${esc(dog.name)}.</strong> ${esc(sizeAdjective(dog.size))} honden gelden vanaf ${['large', 'veryLarge'].includes(dog.size) ? '6' : '8'} jaar als senior. Kies voor sprongen, rollen en steunen alleen rustige varianten; overleg bij twijfel met je dierenarts.</div>` : '';
     return `<div class="page">
       <section class="hero"><div><span class="eyebrow">Een vrolijke oefening per keer</span><h1>Hoi ${esc(dog.name)} en baasje.</h1><p>Een goed trucje begint met plezier, rust en kleine stapjes. We oefenen op jullie tempo.</p><div class="hero-actions"><button class="button light" data-action="go" data-view="plan">Bekijk jullie leerplan</button><button class="button ghost" data-action="open-next" ${next ? '' : 'disabled'}>Verder oefenen</button></div></div><div class="hero-avatar">${avatarSvg(dog)}</div></section>
       ${seniorNotice}
@@ -584,7 +588,7 @@
     return `<div class="page"><span class="eyebrow">Alles blijft op dit apparaat</span><h1>Profiel van ${esc(dog.name)}</h1><p class="subtle">Pas de gegevens of illustratie aan. Dit verandert alleen jouw lokale profiel.</p>
       <section class="card avatar-card"><div class="avatar-preview">${avatarSvg(dog)}</div><div><h2>${esc(dog.name)}</h2><p class="profile-summary">${esc(ageText(dog))} · ${esc(sizeName(dog.size))} · ${esc(isUnknownOrMixed(dog.breed) || ['Kruising', 'Onbekend'].includes(dog.breedCategory) ? 'dichtstbijzijnde illustratietype' : breedLabel(dog.breed))}</p><span class="badge">${esc(ageStageLabel(dog))}</span></div></section>
       ${!rules.isAdult ? `<div class="notice warning">${esc(dog.name)} is nog een pup. Grote en zeer grote honden gelden vanaf 18 maanden als volwassen; andere honden vanaf 12 maanden.</div>` : ''}
-      ${rules.isSenior ? `<div class="notice sage">Senioradvies: ${esc(sizeName(dog.size))}e honden gelden vanaf ${['large', 'veryLarge'].includes(dog.size) ? '6' : '8'} jaar als senior.</div>` : ''}
+      ${rules.isSenior ? `<div class="notice sage">Senioradvies: ${esc(sizeAdjective(dog.size))} honden gelden vanaf ${['large', 'veryLarge'].includes(dog.size) ? '6' : '8'} jaar als senior.</div>` : ''}
       <section class="card"><h2>Gegevens</h2><div class="field"><label for="profile-name">Naam</label><input id="profile-name" maxlength="40" value="${esc(dog.name)}"></div>
         <div class="field"><label for="profile-gender">Geslacht</label><select id="profile-gender"><option value="male" ${dog.gender === 'male' ? 'selected' : ''}>Jongen — hij, hem, zijn</option><option value="female" ${dog.gender === 'female' ? 'selected' : ''}>Meisje — zij, haar</option></select></div>
         <div class="field"><label for="profile-breed">Ras</label><select id="profile-breed"><option value="Gemengd ras" ${dog.breed === 'Gemengd ras' ? 'selected' : ''}>Gemengd ras / kruising</option><option value="Weet ik niet" ${dog.breed === 'Weet ik niet' ? 'selected' : ''}>Ik weet het niet</option><option value="Mijn ras staat er niet bij" ${dog.breed === 'Mijn ras staat er niet bij' ? 'selected' : ''}>Mijn ras staat er niet bij</option>${customBreedOption}${breedEntries.map((breed) => `<option value="${esc(breed.naam)}" ${dog.breed === breed.naam ? 'selected' : ''}>${esc(breedLabel(breed.naam))}${breedLabel(breed.naam) !== breed.naam ? ` (${esc(breed.naam)})` : ''}</option>`).join('')}</select><small>Bij kruising of onbekend ras tonen we het dichtstbijzijnde illustratietype.</small></div>

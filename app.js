@@ -804,6 +804,7 @@
     }
     save();
     renderApp();
+    if (advanceToNext && isKnown) window.scrollTo(0, 0);
   }
 
   function markStepChanged() {

@@ -578,7 +578,7 @@
         ${trick.veelgemaakteFout ? `<section class="card"><h3>Veelgemaakte fout</h3><p>${esc(personalized(trick.veelgemaakteFout, dog))}</p><h3>Loopt het even vast?</h3><p>${esc(personalized(trick.alsHetVastloopt, dog))}</p></section>` : ''}
         ${trick.waarschuwing ? `<section class="notice warning"><strong>Let op</strong><br>${esc(personalized(trick.waarschuwing, dog))}</section>` : ''}
         <section class="card"><label class="toggle-row"><input type="checkbox" data-action="mark-known" data-id="${id}" ${isKnown ? 'checked' : ''}><span><strong>Dit kan</strong><br><span class="help">Vink aan als ${esc(dog.name)} deze truc al beheerst.</span></span></label></section>
-      </div><aside class="card"><h3>Markeer het goede moment</h3><p class="subtle">Tik op de grote klikker wanneer het precies goed gaat.</p>${renderClicker(dog)}<p class="help">Een klik is altijd een belofte van een beloning. Gebruik liever het woord “Ja” als geluid aan staat niet prettig is.</p></aside></div>
+      </div><aside class="card"><h3>Markeer het goede moment</h3><p class="subtle">Tik op de grote klikker wanneer het precies goed gaat.</p>${renderClicker(dog)}<p class="help">Een klik is altijd een belofte van een beloning. Gebruik liever "Yes" als met geluid aan niet prettig is. Liefst werken met een echte training clicker.</p></aside></div>
     </div>`;
   }
 

@@ -502,7 +502,7 @@
   function renderDashboard(dog) {
     const plan = getPlan(dog);
     const eligible = plan.filter((trick) => !blockedForDog(trick, dog));
-    const completed = new Set(dog.completedTricks || []);
+    const completed = new Set([...(dog.completedTricks || []), ...(dog.knownTricks || [])]);
     const doneCount = eligible.filter((trick) => completed.has(trickId(trick.naam))).length;
     const next = eligible.find((trick) => !completed.has(trickId(trick.naam)));
     const rules = ageRules(dog);
@@ -985,7 +985,8 @@
     } else if (action === 'back-to-plan') {
       state.selectedTrickId = null; state.view = 'plan'; save(); renderApp();
     } else if (action === 'open-next') {
-      const next = getPlan(dog).find((trick) => !blockedForDog(trick, dog) && !(dog.completedTricks || []).includes(trickId(trick.naam)));
+      const completed = new Set([...(dog.completedTricks || []), ...(dog.knownTricks || [])]);
+      const next = getPlan(dog).find((trick) => !blockedForDog(trick, dog) && !completed.has(trickId(trick.naam)));
       if (next) { state.selectedTrickId = trickId(next.naam); save(); renderApp(); }
     } else if (action === 'add-trick') {
       if (state.onboarding) return;

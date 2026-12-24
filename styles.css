@@ -131,6 +131,7 @@ p { line-height: 1.65; }
 .plan-row p { margin: .2rem 0 0; color: var(--muted); font-size: .86rem; }
 .plan-row button { border: 0; background: none; color: var(--red); text-align: left; font-weight: 700; cursor: pointer; }
 .plan-row.completed .plan-number { background: var(--sage); color: #40503d; }
+.plan-row.completed .toggle-row input { accent-color: #40503d; }
 .plan-row.blocked { background: #fbf6f3; }
 .training-layout { display: grid; grid-template-columns: minmax(0,1fr) 250px; gap: 1rem; align-items: start; }
 .training-image { width: 100%; max-height: 220px; object-fit: contain; }

@@ -125,6 +125,9 @@ def main():
 
             page.locator('.bottom-nav [data-view="plan"]').click()
             assert page.locator('[data-action="mark-known"][data-id="neus-tegen-hand"]').is_checked()
+            known_row = page.locator('.plan-row[data-trick-id="neus-tegen-hand"]')
+            assert 'completed' in known_row.get_attribute('class')
+            assert page.evaluate("getComputedStyle(document.querySelector('.plan-row[data-trick-id=\\\"neus-tegen-hand\\\"] [data-action=\\\"mark-known\\\"]')).accentColor") == 'rgb(64, 80, 61)'
             plan_text = page.locator('.plan-list').inner_text()
             learning_order = ['Neus tegen hand', 'Doelschijfje aanraken', 'Speelgoed vasthouden', 'Deur dicht doen']
             learning_positions = [plan_text.index(name) for name in learning_order]
@@ -136,6 +139,10 @@ def main():
             for trick_id, number in expected_plan_numbers.items():
                 row = page.locator(f'.plan-row[data-trick-id="{trick_id}"]')
                 assert row.locator('.plan-number').inner_text() == number
+            page.locator('.bottom-nav [data-view="dashboard"]').click()
+            assert page.locator('.next-card h2').inner_text() == 'Doelschijfje aanraken'
+            page.locator('[data-action="open-next"]').click()
+            assert page.locator('.page h1').inner_text() == 'Doelschijfje aanraken'
             page.locator('.bottom-nav [data-view="dashboard"]').click()
             assert 'dichtstbijzijnde illustratietype' in page.locator('.page').inner_text()
             page.locator('.bottom-nav [data-view="plan"]').click()

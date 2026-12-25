@@ -381,7 +381,7 @@
     const dogOptions = state.dogs.map((item) => `<option value="${esc(item.id)}" ${item.id === dog.id ? 'selected' : ''}>${esc(item.name)}</option>`).join('');
     return `<header class="topbar"><div class="topbar-inner">
       <a class="brand" href="./" aria-label="hondentrucs.nl, startpagina">
-        <span class="brand-mark" aria-hidden="true">H</span><span class="brand-copy"><strong>hondentrucs.nl</strong><span>kleine stappen, natte neuzen</span></span>
+        <span class="brand-mark" aria-hidden="true">H</span><span class="brand-copy"><strong>hondentrucs.nl</strong><span>samen leren, samen plezier</span></span>
       </a>
       <label class="visually-hidden" for="dog-switcher">Actieve hond</label>
       <select class="dog-switcher" id="dog-switcher" data-action="switch-dog">${dogOptions}</select>

@@ -96,6 +96,10 @@ def main():
                 image = lazy_images.nth(index)
                 image.scroll_into_view_if_needed()
                 page.wait_for_function('(image) => image.complete && image.naturalWidth > 0', arg=image.element_handle())
+            image_ratios = page.locator('.landing-main img').evaluate_all(
+                '(images) => images.map((image) => ({display: image.getBoundingClientRect().width / image.getBoundingClientRect().height, source: image.naturalWidth / image.naturalHeight}))'
+            )
+            assert all(abs(image['display'] - image['source']) < 0.1 for image in image_ratios), image_ratios
             assert not outside_requests, f'Unexpected external requests on homepage: {outside_requests}'
 
             page.goto(f'{base_url}/training.html', wait_until='networkidle')

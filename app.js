@@ -570,7 +570,7 @@
     const id = trickId(trick.naam);
     const isKnown = known.has(id);
     return `<div class="page"><button class="plain-link" data-action="back-to-plan">← Naar leerplan</button>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<button class="plain-link" data-action="go" data-view="guide">Trainingsuitleg →</button><br><br>
-      <span class="eyebrow">Truc ${trickNumber(trick)} · niveau ${trick.niveau} · ${isBlocked ? 'voorlopig geblokkeerd' : 'oefen samen'}</span><h1>${esc(trick.naam)}</h1><p class="subtle">${esc(personalized(trick.doel, dog))}</p>
+      <span class="eyebrow">Truc ${trickNumber(trick)} · niveau ${trick.niveau} · ${isBlocked ? 'voorlopig geblokkeerd' : 'oefen samen'}</span><br><br><h1>${esc(trick.naam)}</h1><p class="subtle">${esc(personalized(trick.doel, dog))}</p>
       ${isBlocked ? `<div class="notice warning">Deze truc is voor ${esc(dog.name)} geblokkeerd zolang ${pronouns(dog).subject} een pup is. Je kunt de uitleg bewaren voor later; kies nu een rustige basisvaardigheid.</div>` : ''}
       ${seniorNotice}${extraNotice}
       <div class="training-layout"><div>

@@ -88,7 +88,14 @@ def main():
             assert page.locator('#hero-title').inner_text() == 'Leer je hond trucs, stap voor stap.'
             assert page.locator('a[href="./training.html"]').count() > 0
             assert page.locator('[data-dog-cta-label]').all_inner_texts() == ['Stel je hond voor', 'Stel je hond voor']
-            assert page.evaluate('Array.from(document.images).every((image) => image.complete && image.naturalWidth > 0)')
+            hero_image = page.locator('.landing-hero-image')
+            assert hero_image.evaluate('(image) => image.complete && image.naturalWidth > 0')
+            lazy_images = page.locator('img[loading="lazy"]')
+            assert lazy_images.count() == 3
+            for index in range(lazy_images.count()):
+                image = lazy_images.nth(index)
+                image.scroll_into_view_if_needed()
+                page.wait_for_function('(image) => image.complete && image.naturalWidth > 0', arg=image.element_handle())
             assert not outside_requests, f'Unexpected external requests on homepage: {outside_requests}'
 
             page.goto(f'{base_url}/training.html', wait_until='networkidle')

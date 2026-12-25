@@ -162,7 +162,9 @@ def main():
             assert page.locator('.next-card h2').inner_text() == 'Doelschijfje aanraken'
             page.locator('[data-action="open-next"]').click()
             assert page.locator('.page h1').inner_text() == 'Doelschijfje aanraken'
-            page.locator('[data-action="mark-known"][data-id="doelschijfje-aanraken"]').click()
+            gelukt_button = page.locator('[data-action="complete-trick"][data-id="doelschijfje-aanraken"]')
+            assert 'Gelukt' in gelukt_button.inner_text()
+            gelukt_button.click()
             assert page.locator('.page h1').inner_text() == 'Speelgoed vasthouden'
             page.locator('.bottom-nav [data-view="dashboard"]').click()
             assert 'dichtstbijzijnde illustratietype' in page.locator('.page').inner_text()
@@ -175,7 +177,7 @@ def main():
             assert 'hooguit polshoogte' not in page.locator('.detail-list').inner_text()
             page.locator('[data-action="back-to-plan"]').click()
             page.locator('[data-action="open-trick"][data-id="neus-tegen-hand"]').first.click()
-            page.locator('[data-action="mark-known"][data-id="neus-tegen-hand"]').check()
+            assert page.locator('[data-action="complete-trick"][data-id="neus-tegen-hand"]').get_attribute('aria-pressed') == 'true'
             page.locator('[data-action="clicker-toggle"]').uncheck()
             page.locator('[data-action="clicker"]').click()
             assert page.locator('.clicker-count').inner_text() == '1'
@@ -238,13 +240,13 @@ def main():
             assert 'Alleen na akkoord van de dierenarts' in page.locator('.detail-list').inner_text()
             page.locator('[data-action="back-to-plan"]').click()
             page.locator('.plan-row[data-trick-id="neus-tegen-hand"] > div > [data-action="open-trick"]').click()
-            page.locator('[data-action="mark-known"][data-id="neus-tegen-hand"]').click()
+            page.locator('[data-action="complete-trick"][data-id="neus-tegen-hand"]').click()
             assert page.locator('.page h1').inner_text() == 'Poten op een verhoging'
             assert not dialogs
-            page.locator('[data-action="mark-known"][data-id="poten-op-een-verhoging"]').click()
+            page.locator('[data-action="complete-trick"][data-id="poten-op-een-verhoging"]').click()
             assert page.locator('.page h1').inner_text() == 'Op je rug zitten'
             assert not dialogs
-            page.locator('[data-action="mark-known"][data-id="op-je-rug-zitten"]').click()
+            page.locator('[data-action="complete-trick"][data-id="op-je-rug-zitten"]').click()
             assert page.locator('.page h1').inner_text() == 'Het leerplan van Tess QA'
             assert dialogs == ['Van harte gefeliciteerd, jullie hebben het leerplan voltooid!']
 

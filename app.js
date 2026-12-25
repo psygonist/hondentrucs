@@ -578,7 +578,7 @@
         <section class="card"><h3>Wat heb je nodig?</h3><p>${esc(personalized(trick.benodigd, dog))}</p><h3>Signaal</h3><p>${esc(personalized(trick.signaal, dog))}</p></section>
         ${trick.veelgemaakteFout ? `<section class="card"><h3>Veelgemaakte fout</h3><p>${esc(personalized(trick.veelgemaakteFout, dog))}</p><h3>Loopt het even vast?</h3><p>${esc(personalized(trick.alsHetVastloopt, dog))}</p></section>` : ''}
         ${trick.waarschuwing ? `<section class="notice warning"><strong>Let op</strong><br>${esc(personalized(trick.waarschuwing, dog))}</section>` : ''}
-        <section class="card"><label class="toggle-row"><input type="checkbox" data-action="mark-known" data-id="${id}" ${isKnown ? 'checked' : ''}><span><strong>Dit kan</strong><br><span class="help">Vink aan als ${esc(dog.name)} deze truc al beheerst.</span></span></label></section>
+        <section class="card training-completion"><div><h3>Kunnen jullie dit al?</h3><p class="help">Laat het weten zodra ${esc(dog.name)} deze truc beheerst.</p></div><button class="button completion-button" data-action="complete-trick" data-id="${id}" aria-pressed="${isKnown}"><span aria-hidden="true">✓</span> Gelukt</button></section>
       </div><aside class="card"><h3>Markeer het goede moment</h3><p class="subtle">Tik op de grote klikker wanneer het precies goed gaat.</p>${renderClicker(dog)}<p class="help">Een klik is altijd een belofte van een beloning. Gebruik liever "Yes" als met geluid aan niet prettig is. Liefst werken met een echte training clicker.</p></aside></div>
     </div>`;
   }
@@ -999,6 +999,8 @@
       const completed = new Set([...(dog.completedTricks || []), ...(dog.knownTricks || [])]);
       const next = getPlan(dog).find((trick) => !blockedForDog(trick, dog) && !completed.has(trickId(trick.naam)));
       if (next) { state.selectedTrickId = trickId(next.naam); save(); renderApp(); }
+    } else if (action === 'complete-trick') {
+      toggleKnown(button.dataset.id, true, true);
     } else if (action === 'add-trick') {
       if (state.onboarding) return;
       startOnboarding('edit-tricks', dog);
